@@ -298,7 +298,7 @@ SNSDAM(한글 표기 SNS담(sns담))은 인스타그램·유튜브·틱톡·쓰�
 
 ## 8. WhatsApp 채널 공지 포맷터 · wa.me 링크 생성기
 
-**[WhatsApp 채널 공지 포맷터 · wa.me 링크 생성기](https://snsdam.com/whatsapp-channel-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 국가번호·전화번호·미리 채울 문구로 **wa.me 클릭 채팅 링크**와 **QR 코드(SVG·PNG)**를 만들고, WhatsApp 서식(굵게·기울임·취소선·고정폭·인용·목록)으로 꾸민 공지를 실시간 말풍선 미리보기로 확인해 원문 그대로 복사할 수 있는 무료 도구입니다.
+**[WhatsApp 채널 공지 포맷터 · wa.me 링크 생성기](https://snsdam.com/whatsapp-channel-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 국가번호·전화번호·미리 채울 문구로 **wa.me 클릭 채팅 링크**와 **QR 코드(SVG·PNG) 파일**을 만들고, WhatsApp 서식(굵게·기울임·취소선·고정폭·인용·목록)으로 꾸민 공지를 실시간 말풍선 미리보기로 확인해 원문 그대로 복사할 수 있는 무료 도구입니다.
 
 ### 8-1. 입력과 결과
 
