@@ -1,0 +1,575 @@
+틱톡 해시태그는 몇 개를 붙여야 할지, 미국 타깃 인스타그램 게시물의 첫 줄은 영어로 어떻게 시작할지, 내 홈페이지 SEO 점수는 몇 점인지, 면세점 상품 홍보문구는 한국어와 영어를 어떻게 같이 쓸지. 이런 질문은 검색으로 답을 찾기보다 **실제 화면에서 점수와 문구로 바로 확인하는 편**이 빠릅니다.
+
+SNSDAM(SNS담(sns담)) 무료 도구는 2026년 12월 26일 하루 사이에 66종에서 74종으로 늘었습니다. 새로 추가된 8종은 **찜·알림받기 리워드 캠페인 문구 생성기, 홈페이지 SEO·검색 유입 100점 진단기, 틱톡 해시태그·캡션·커버 문구 생성기, 미국·영어권 인스타 해시태그·캡션 생성기, 페이스북 게시물·그룹 홍보 문구 생성기, 오늘의집 집들이·스크랩 문구 생성기, 면세점 4곳 상품·브랜드 홍보문구 생성기, 네이버 인플루언서 홈·팬 유도 점검기**입니다. 채널 문구 생성 6종과 진단·점검 2종으로, 플랫폼별로 달라지는 버튼 이름과 글자수 규격표까지 함께 들어 있습니다.
+
+74종 전체 목록은 [SNSDAM 무료 도구 74종 허브](https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 한 화면에, 마케팅 가이드는 [SNSDAM 블로그](https://snsdam.com/blog?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) 27편에 계속 정리되어 있습니다.
+
+SNSDAM(한글 표기 SNS담(sns담))은 인스타그램·유튜브·틱톡·쓰레드·X·네이버·카카오톡·페이스북·커머스·언론홍보까지 **무료 SNS 마케팅 도구 74종**과 **284개 SNS 상품·100개 카테고리**를 운영하는 SNS 활성화 서비스입니다. 무료 도구는 회원가입·로그인 없이 쓸 수 있고, 인스타그램·유튜브·틱톡 계정 비밀번호를 요구하지 않습니다. 입력한 값은 브라우저 안에서만 처리되며, 홈페이지 SEO 진단의 주소 모드만 공개된 홈페이지 HTML을 서버가 읽습니다.
+
+---
+
+## 1. 무료 도구 74종 — 새로 추가된 8종 한눈에 보기
+
+2026년 12월 27일 기준 SNSDAM(SNS담(sns담)) 무료 도구는 74종입니다. 직전 66종 이후 새로 추가된 8종은 다음과 같습니다.
+
+| 카테고리 | 무료 도구 | 주소 |
+| --- | --- | --- |
+| 커머스·쇼핑몰 | 찜·알림받기 리워드 캠페인 문구 생성기 — 플랫폼 24곳 · 리워드 6종 · 채널 문구 5안 · 버튼 명칭 표 | [snsdam.com/wishlist-event-helper](https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 공통·콘텐츠 | 홈페이지 SEO·검색 유입 100점 진단기 — 12항목 100점 · S\~D 등급 · 개선 우선순위 TOP 3 | [snsdam.com/website-seo-check](https://snsdam.com/website-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 틱톡 | 틱톡 해시태그·캡션·커버 문구 생성기 — 해시태그 3·5·8개 세트 · 첫 3초 훅 · 100점 진단 | [snsdam.com/tiktok-hashtag-helper](https://snsdam.com/tiktok-hashtag-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 인스타그램 | 미국·영어권 인스타 해시태그·캡션 생성기 — 영어 해시태그 3·5·8개 세트 · 첫 줄 캡션 5종 · ET·PT·KST | [snsdam.com/us-insta-helper](https://snsdam.com/us-insta-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 공통·콘텐츠 | 페이스북 게시물·그룹 홍보 문구 생성기 — 모드 4종 · 문구 3안 · CTA·해시태그 | [snsdam.com/facebook-copy-helper](https://snsdam.com/facebook-copy-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 커머스·쇼핑몰 | 오늘의집 집들이·스크랩 문구 생성기 — 공간 8종 · 제목 5안 · 태그 10개 | [snsdam.com/ohou-content-helper](https://snsdam.com/ohou-content-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 커머스·쇼핑몰 | 면세점 4곳 상품·브랜드 홍보문구 생성기 — 한·영·요약 · 주의사항 체크 | [snsdam.com/dutyfree-helper](https://snsdam.com/dutyfree-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 네이버 | 네이버 인플루언서 홈·팬 유도 점검기 — 100점 진단 · 즉시 수정 제안 | [snsdam.com/naver-influencer-helper](https://snsdam.com/naver-influencer-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+
+74종은 13개 카테고리로 나뉩니다.
+
+| 카테고리 | 개수 | 이번에 새로 더해진 도구 |
+| --- | --- | --- |
+| 인스타그램 | 18종 | 미국·영어권 인스타 해시태그·캡션 생성기 |
+| 유튜브 | 8종 | — |
+| 틱톡 | 3종 | 틱톡 해시태그·캡션·커버 문구 생성기 |
+| 네이버 | 10종 | 네이버 인플루언서 홈·팬 유도 점검기 |
+| 카카오톡 | 4종 | — |
+| 커머스·쇼핑몰 | 15종 | 찜·알림받기 리워드 캠페인 문구, 오늘의집 집들이·스크랩 문구, 면세점 4곳 홍보문구 |
+| 스레드·X | 2종 | — |
+| 텔레그램 | 1종 | — |
+| WhatsApp | 1종 | — |
+| 체험단·협찬 | 4종 | — |
+| 언론·보도 | 1종 | — |
+| 광고·예산 | 2종 | — |
+| 공통·콘텐츠 | 5종 | 홈페이지 SEO 100점 진단기, 페이스북 게시물·그룹 홍보 문구 |
+
+18 + 8 + 3 + 10 + 4 + 15 + 2 + 1 + 1 + 4 + 1 + 2 + 5 = 74종입니다. 전체 목록과 바로가기는 [SNSDAM 무료 도구 74종 허브](https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 확인할 수 있고, 기존 도구 66종 사용법은 [SNS 마케팅 무료 도구 총정리](https://snsdam.com/blog/snsdam-free-tools-26-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)와 [SNSDAM 무료 도구 가이드(GitHub Pages)](https://sinjomarketing.github.io/)에 정리해 두었습니다.
+
+### 1-1. 신규 8종 한 장 비교
+
+| 도구 | 넣는 값 | 나오는 결과 |
+| --- | --- | --- |
+| 찜·알림받기 리워드 캠페인 문구 | 플랫폼 24곳, 리워드 6종, 혜택·기간·타깃 | 채널별 문구 5안, 클릭 유도 100점, 금지·주의 표현 체크 |
+| 홈페이지 SEO 100점 진단 | 홈페이지 주소 또는 HTML 소스 | 12항목 100점, S\~D 등급, 개선 우선순위 TOP 3 |
+| 틱톡 해시태그·캡션 | 카테고리 10종, 키워드, 톤 | 해시태그 3·5·8개 세트, 첫 3초 훅, 캡션 3안, 커버 문구 |
+| 미국·영어권 인스타 | 주제 10종, 미국 도시 12곳, CTA 목표 | 영어 태그 3·5·8개 세트, 영어 첫 줄 캡션 5종(한국어 뜻), ET·PT·KST 시간 |
+| 페이스북 홍보 문구 | 모드, 톤 3종, 유도 목적 5종, 이름·혜택 | 문구 3안, CTA, 해시태그, 과장·금지 표현 점검 |
+| 오늘의집 집들이 문구 | 공간 8종, 스타일 6종, 평수·핵심 아이템 | 제목 5안, 도입 2줄, 스크랩 유도 문구, 추천 태그 10개 |
+| 면세점 홍보문구 | 면세점 4곳, 카테고리 8종, 타깃 3종 | 한국어·영어 홍보문구, 1줄 요약, 주의사항 5종 체크 |
+| 네이버 인플루언서 점검 | 한줄 소개, 주제 키워드, 챌린지 제목, 팬 유도 문구 | 100점 진단, 체크리스트 5개, 즉시 수정 제안 |
+
+여덟 도구 모두 **SAMPLE 예시 화면**으로 먼저 결과를 볼 수 있고, 내 값을 넣으면 예시가 실제 결과로 바뀝니다.
+
+---
+
+## 2. 찜·알림받기 리워드 캠페인 문구 생성기 — 플랫폼마다 다른 버튼 이름까지
+
+**[찜·알림받기 리워드 캠페인 문구 생성기](https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 플랫폼 24곳과 리워드 유형 6종을 고르고 혜택·기간·타깃만 넣으면 **채널별 캠페인 문구 5안**과 **실제 버튼 명칭 표**를 만들어 주는 무료 도구입니다.
+
+### 2-1. 입력 항목
+
+- **플랫폼 24곳** — 네이버 스마트스토어·네이버 쇼핑·카카오 톡딜·쿠팡·올리브영·무신사·29CM·W컨셉·롯데/신라/신세계/현대백화점 면세점·에이블리·지그재그·오늘의집·마켓컬리·아이디어스·G마켓·옥션·11번가·여신티켓·강남언니·모두닥·네이버 플레이스
+- **리워드 유형 6종** — 상품 찜 · 브랜드 찜 · 알림받기(소식받기) · 재입고 알림 · 장바구니 · 쿠폰받기
+- **혜택·기간·타깃** — 상품·매장·브랜드명, 혜택(예: 1,000원 쿠폰), 시작일·종료일, 타깃 5종(전체 고객·신규 고객·재방문 고객·휴면 고객·앱 신규 가입), 목표 수량
+
+### 2-2. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 클릭 유도 점수 100점 · S\~D 등급 · 예상 저장 전환율 |
+| 문구 | 채널별 캠페인 문구 5안(인스타그램 피드·스토리·카카오톡 알림톡·상세페이지 배너·마감 리마인드) |
+| 점검 | 글자수 카운터 · 금지·주의 표현 체크 · 점검 항목 11개 |
+| 표 | 플랫폼별 실제 버튼 명칭 표 · 채널별 글자수 규격표 |
+| 조언 | 맞춤 조언 3가지 · 결과 요약 복사 |
+| 주문 연결 | 고른 플랫폼·리워드 유형에 맞는 실제 판매 상품으로 주문 직결 |
+
+점수 공식은 **혜택·행동·이유 공식(40점) + 실제 버튼명·기간(30점) + 채널 길이 최적화(20점) − 금지 표현 감점(10점)** 입니다. 예시 화면에서는 혜택·행동·이유가 빠진 초안이 58점(D)으로 나오고, 예상 저장 전환율 2.1%·금지 표현 2건·피드 198자·스토리 58자·점검 항목 11개·플랫폼 표 24곳이 함께 표시됩니다.
+
+### 2-3. 플랫폼별 버튼 이름이 다르다는 점
+
+같은 찜이라도 플랫폼마다 실제 버튼 이름이 다릅니다. 도구는 선택한 플랫폼의 실제 표기를 문구에 그대로 넣어 줍니다.
+
+- 네이버 스마트스토어 — **찜** (2022년 10월 19일부터 '알림받기'가 '찜'으로 통합)
+- 오늘의집 — **스크랩**
+- G마켓·옥션 — **관심상품**
+- 네이버 플레이스 — **저장**
+
+문구와 주문 상품의 버튼 이름을 일치시켜야 안내가 어긋나지 않습니다.
+
+### 2-4. 채널별 글자수 규격표
+
+| 채널 | 권장 글자수 | 주의할 점 |
+| --- | --- | --- |
+| 인스타그램 피드 공지 | 2,200자 이내 | 첫 줄 125자에서 [더보기]로 접힙니다. 혜택을 첫 줄에 넣으세요. |
+| 스토리·릴스 짧은 문구 | 120자 이내 | 한 줄로 보이게. 버튼 이름을 그대로 적습니다. |
+| 카카오톡 알림톡·문자 | 200자 이내 | 광고성 정보라면 (광고) 표시와 수신 동의가 필요합니다. |
+| 상세페이지 배너 문구 | 헤드라인 24자 · 서브 46자 | 모바일 배너에서 줄바꿈이 보기 좋게 유지되도록 짧게 씁니다. |
+| 마감 리마인드(D-1) | 200자 이내 | 종료일을 정확히 적고, 이미 참여한 고객은 제외해 발송하세요. |
+
+### 2-5. 이렇게 쓰면 안전합니다
+
+- **보장·과장 표현은 피합니다.** 확정 지급·최고·1위 같은 과장 표현과 현금·환급 문구는 표시광고·플랫폼 정책 위험이 있어 금지·주의 표현 체크에서 걸러 줍니다.
+- **기간과 대가성 표기를 꼭 넣습니다.** 이벤트 기간(시작\~종료일)과 "이벤트 참여 리워드 제공" 같은 대가성 표기를 한 줄 넣어야 분쟁을 줄일 수 있습니다.
+- **입력값은 서버로 보내지 않습니다.** 문구 생성은 브라우저 안에서만 처리되고, 주문 상품 목록을 확인할 때만 판매 목록을 한 번 조회합니다.
+
+### 2-6. 함께 쓰는 도구
+
+- [마진·수수료 계산기](https://snsdam.com/commerce-margin-calc?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 리워드 혜택을 반영한 건당 순이익·마진율
+- [협찬·광고 표기 점검기](https://snsdam.com/ad-disclosure-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 리워드 제공 시 공정위 표기 문구
+- [체험단 모집글·미션 가이드라인 생성기](https://snsdam.com/reviewer-guide-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 리워드 캠페인 모집 공고문
+- [오늘의집 집들이·스크랩 문구 생성기](https://snsdam.com/ohou-content-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 오늘의집 스크랩 캠페인 문구
+
+---
+
+## 3. 홈페이지 SEO·검색 유입 100점 진단기 — 주소 하나로 12항목 점검
+
+**[홈페이지 SEO·검색 유입 100점 진단기](https://snsdam.com/website-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 홈페이지 주소를 넣으면 **타이틀·메타 설명·H1·구조화 데이터·이미지 alt·viewport·HTTPS·canonical·OG 카드·lang·색인 허용·본문 구조** 12항목을 분석해 100점 점수, S\~D 등급, 개선 우선순위 TOP 3를 알려 주는 무료 도구입니다.
+
+### 3-1. 12개 항목과 배점
+
+| 항목 | 배점 | 항목 | 배점 |
+| --- | --- | --- | --- |
+| 타이틀 태그 | 15점 | HTTPS | 8점 |
+| 메타 설명 | 12점 | canonical | 7점 |
+| H1 | 10점 | OG·Twitter 카드 | 8점 |
+| 구조화 데이터(JSON-LD) | 10점 | html lang | 4점 |
+| 이미지 alt | 10점 | 색인 허용(robots) | 3점 |
+| 모바일 viewport | 8점 | 본문 분량·소제목 구조 | 5점 |
+
+합계 100점이며 등급은 S 90점 이상 · A 80점 이상 · B 70점 이상 · C 60점 이상 · D 60점 미만입니다.
+
+### 3-2. 진단하는 두 가지 방법
+
+1. **주소로 진단** — 홈페이지 주소(예: https://내사이트.com)를 넣고 [진단하기]를 누릅니다. 서버가 공개 HTML만 읽습니다. 기본 포트(80·443) 주소를 지원합니다.
+2. **HTML 직접 붙여넣기** — 로그인·쿠키가 필요한 페이지나 서버가 페이지를 못 읽는 경우, 브라우저에서 Ctrl+U(페이지 소스 보기) → Ctrl+A → Ctrl+C로 HTML 소스를 복사해 붙여넣습니다. 붙여넣은 HTML은 서버로 보내지 않고 브라우저 안에서만 분석합니다.
+
+### 3-3. 결과 항목과 예시 화면
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 100점 점수 · S\~D 등급 · 통과 항목 개수 |
+| 항목별 | 12항목별 점수와 설명 · 항목별 막대 |
+| 개선 | 개선 우선순위 TOP 3 · 맞춤 조언 |
+| 정보 | 페이지에서 읽은 핵심 정보(타이틀 길이·메타 설명 길이·이미지 alt 개수·본문 글자 등) |
+| 저장 | 진단 요약 복사 · 다시 진단 |
+
+예시 화면에서는 초기 진단이 68점(C)으로 표시되고, 통과 항목 7개, JSON-LD 0개, 타이틀 점수 8점, 이미지 alt 4점, 개선 TOP 3 3개, 진단 항목 12개, 메타 설명 96자가 함께 나옵니다.
+
+### 3-4. 안전한 조회 범위
+
+- **공개 HTML만 읽습니다.** 로그인·쿠키·비밀번호가 필요한 페이지는 HTML 붙여넣기 모드를 씁니다.
+- **내부 주소는 차단합니다.** localhost·127.0.0.1·사설 IP·내부 도메인·IP 리터럴·기본 포트 외 주소와 내부로 향하는 리다이렉트는 요청하지 않습니다(SSRF 방어). 리다이렉트는 최대 3회까지 안전 검사를 거쳐 따라갑니다.
+- **응답은 6초·400KB에서 끊습니다.** 너무 큰 페이지는 앞 400KB까지만 분석하고 잘림을 표시합니다.
+- **같은 주소는 10분 캐시**이며, IP당 10분 12회로 요청을 제한합니다. 무료입니다.
+
+### 3-5. 점수를 읽을 때 주의할 점
+
+이 점수는 **페이지 HTML에서 확인되는 기술 SEO 항목만 본 참고용 지표**입니다. 검색엔진의 공식 순위 알고리즘이 아니며, 실제 순위에는 콘텐츠 품질·백링크·검색 의도 일치도가 함께 작용합니다. 1순위 항목부터 고치고 다시 진단해 점수가 올랐는지 확인하는 식으로 쓰세요.
+
+### 3-6. 함께 쓰는 도구
+
+- [글자수·SEO 체크](https://snsdam.com/text-counter?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 본문 글자수와 키워드 밀도 점검
+- [블로그 상위노출 자가진단](https://snsdam.com/naver-blog-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 키워드 반복·분량·이미지·링크 100점 점검
+- [네이버 키워드 경쟁도](https://snsdam.com/naver-keyword?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 키워드 문서 수로 경쟁지수 계산
+- [UTM·QR 생성기](https://snsdam.com/utm-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 유입 경로 추적 링크
+- [네이버 키워드 경쟁도 분석 가이드](https://snsdam.com/blog/naver-keyword-competition-analysis?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+
+---
+
+## 4. 틱톡 해시태그·캡션·커버 문구 생성기 — 3·5·8개 세트와 첫 3초 훅
+
+**[틱톡 해시태그·캡션·커버 문구 생성기](https://snsdam.com/tiktok-hashtag-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 카테고리 10종과 키워드, 톤만 고르면 대형·중형·니치를 섞은 **해시태그 3·5·8개 세트**, **첫 3초 훅**, **캡션 3안**, **커버 문구**를 만들어 원클릭으로 복사할 수 있는 무료 도구입니다.
+
+### 4-1. 입력 항목
+
+- **카테고리 10종** — 뷰티·스킨케어, 패션·코디, 먹방·맛집, 여행·관광, 카페·디저트, 제품 리뷰·꿀템, 핸드메이드·공방, 게임·e스포츠, 일상·브이로그, 정보·꿀팁
+- **키워드** — 영상의 핵심 키워드(예: 수부지 스킨케어). 비우면 카테고리 기본값을 씁니다.
+- **톤 5종** — 친근·정보·유머·감성·강한 후킹
+
+### 4-2. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 태그 | 해시태그 3·5·8개 세트(대형·중형·니치 조합) · 전체 태그 목록 · 원클릭 복사 |
+| 문구 | 첫 3초 훅 · 캡션 3안 · 커버 문구 |
+| 진단 | 캡션·태그 100점 진단 · 예상 도달 지수 · 추천 태그 수 · 중복 태그 · 영어 태그 · 첫 3초 훅 글자수 |
+| 조언 | 맞춤 조언 3가지 |
+| 주문 연결 | 틱톡 팔로워·조회수·좋아요 상품으로 주문 직결 |
+
+100점 진단은 **해시태그(25) + 중복(15) + 첫 줄 후킹(20) + CTA(15) + 길이(15) + 한영 믹스(10)** 로 계산하고, 등급은 S 90점 이상 · A 80점 이상 · B 70점 이상 · C 60점 이상 · D 60점 미만입니다. 예시 화면에서는 대형 태그 1개만 붙인 초안이 53점(D)으로 표시되고, 3·5·8개 세트와 훅을 적용한 예시는 85점(A)으로 비교됩니다. 예시 요약에는 캡션 148자, 첫 3초 훅 29자, 중복 태그 3개, 영어 태그 0개가 함께 표시됩니다.
+
+### 4-3. 틱톡 해시태그·캡션 규격표
+
+| 항목 | 권장 규격 | 주의할 점 |
+| --- | --- | --- |
+| 캡션 길이 | 2,200자 이내 | 첫 줄 125자 안에 후킹·키워드를 넣어야 접히기 전에 보입니다. |
+| 해시태그 개수 | 3\~8개 | 대형 1\~2개 · 중형 2\~3개 · 니치 2\~3개 조합. 같은 태그 중복은 감점입니다. |
+| 첫 3초 훅 | 40자 이내 | 질문·숫자·반전·강한 한마디로 시선을 붙잡습니다. |
+| 커버 문구 | 14자 이내 | 모바일 그리드에서 잘리지 않게 짧고 굵게 씁니다. |
+| 한영 믹스 | 영어 태그 1\~2개 | #fyp #kbeauty처럼 영어권 검색 태그를 한두 개 섞으면 도달 폭이 넓어집니다. |
+
+### 4-4. 이렇게 쓰면 안전합니다
+
+- **대형·중형·니치를 섞습니다.** 대형 태그는 노출이 넓지만 경쟁이 치열하고, 니치 태그는 조회가 적어도 관심 있는 사람에게 닿습니다.
+- **첫 줄과 첫 3초가 전부입니다.** 틱톡은 첫 3초 이탈이 큰 플랫폼이라 훅과 커버 문구를 영상 첫 장면에 그대로 얹어 보세요.
+- **과장·낚시 표현은 감점입니다.** 실제 내용이 없는 자극 문구는 100점 진단에서 경고한 항목을 다듬습니다.
+- **입력값은 서버로 보내지 않습니다.** 생성은 브라우저 안에서만 처리됩니다.
+
+### 4-5. 함께 쓰는 도구
+
+- [게시물 피드 미리보기](https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 캡션·해시태그로 인스타 [더보기] 접힘과 틱톡 겹침 영역 확인
+- [유튜브·릴스 제목 CTR 점수](https://snsdam.com/ctr-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 틱톡·릴스 제목 점검
+- [틱톡 활동 데이터 분석기](https://snsdam.com/tiktok-data-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 공식 데이터 .zip으로 시청 패턴과 검색어 확인
+- [틱톡 크리에이터 리워드 조건·수익화 조건 상세](https://snsdam.com/blog/tiktok-creator-rewards-conditions?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+
+---
+
+## 5. 미국·영어권 인스타 해시태그·캡션 생성기 — ET·PT·KST 시간까지
+
+**[미국·영어권 인스타 해시태그·캡션 생성기](https://snsdam.com/us-insta-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 주제 10종과 영·한 키워드를 고르면 **영어 대형·중형·니치·미국 도시·한영 믹스 해시태그 3·5·8개 세트**, **영어 첫 줄 캡션 5종(한국어 뜻 병기)**, **CTA 한 줄**을 만들어 주는 무료 도구입니다. 일본 타깃 생성기([일본 타겟 인스타 해시태그·캡션 생성기](https://snsdam.com/jp-insta-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo))의 영어권 버전입니다.
+
+### 5-1. 입력 항목
+
+- **주제 10종** — K-뷰티, K-패션, K-푸드, K-pop, 여행, 카페, 제품 리뷰, 핸드메이드, 게임, 일상
+- **미국 도시 태그 12곳** — LA·NYC 등 미국 주요 도시 중 선택
+- **키워드** — 영어 또는 한국어 키워드(예: glass skin routine). 비우면 주제 기본값을 씁니다.
+- **CTA 목표 5종** — 팔로우 유도 · 저장 유도 · 댓글 유도 · 공유 유도 · 프로필 링크 유도
+
+### 5-2. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 태그 | 영어 해시태그 3·5·8개 세트(대형·중형·니치·미국 도시·한영 믹스) · 전체 태그 목록 |
+| 문구 | 영어 첫 줄 캡션 5종(한국어 뜻 병기) · CTA 한 줄 |
+| 시간 | 미국 동부(ET) · 미국 서부(PT) · 한국(KST) 활동 시간 |
+| 진단 | 캡션·태그 100점 진단 · 예상 참여율 · 추천 해시태그 수 · 미국 도시 태그 수 · 첫 줄 후킹 점수 · CTA 점수 · 전체 캡션 글자수 |
+| 조언 | 맞춤 조언 3가지 |
+| 주문 연결 | 미국 팔로워·좋아요와 외국인 팔로워·좋아요 상품으로 주문 직결 |
+
+100점 진단은 **해시태그(25) + 중복(15) + 첫 줄 후킹(25) + CTA(20) + 글자수(15)** 구성입니다. 예시 화면에서는 K-뷰티 × LA 예시로, 단일 태그·첫 줄 후킹이 없는 초안이 56점(D)·전체 캡션 120자로 표시되고, 도시 태그와 한영 믹스 태그를 더한 예시는 79점(B)으로 비교됩니다.
+
+### 5-3. 영어권 인스타 해시태그·캡션 규격표
+
+| 항목 | 권장 규격 | 주의할 점 |
+| --- | --- | --- |
+| 캡션 길이 | 2,200자 이내 | 첫 줄 125자 안에 후킹을 넣어야 [more] 접히기 전에 보입니다. |
+| 해시태그 개수 | 5\~8개 | 대형 2 · 중형 2 · 니치 1\~2 · 도시 1 · 한영 1 조합. 중복은 감점입니다. |
+| 미국 도시 태그 | 1개 | #LA #NYC #Chicago처럼 지역 태그를 넣으면 현지 노출에 도움이 됩니다. |
+| 한영 믹스 | 1개 | #한국화장품처럼 한국어 태그를 하나 섞으면 한국어 사용자도 찾습니다. |
+| CTA 한 줄 | 1줄 · 50자 이내 | Follow · Save · Comment · Link in bio 중 하나만 넣습니다. |
+| 활동 시간 | ET 저녁 7\~10시 · PT 저녁 6\~9시 | 한국(KST)은 다음 날 오전 9시\~낮 12시(ET 기준)입니다. |
+
+### 5-4. 이렇게 쓰면 안전합니다
+
+- **대형·중형·니치·도시·한영 믹스를 섞습니다.** 도시 태그와 한영 믹스 태그를 하나씩 섞으면 영어권과 한국어 사용자를 함께 잡을 수 있습니다.
+- **첫 줄은 영어 후킹, 뜻도 함께 확인합니다.** 질문·숫자·공감·반전·추천형 첫 줄을 고르고, 한국어 뜻을 보고 내용이 맞는지 확인한 뒤 사용하세요.
+- **미국 시간대를 보고 업로드합니다.** 미국 동부(ET) 저녁 7\~10시는 한국(KST) 다음 날 오전 9시\~낮 12시입니다. 서머타임 기간에는 1시간 이르게 바뀝니다.
+- **입력값은 서버로 보내지 않습니다.** 생성은 브라우저 안에서만 처리됩니다.
+
+### 5-5. 함께 쓰는 도구
+
+- [업로드 골든타임 스케줄러](https://snsdam.com/posting-time?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 타깃·플랫폼별 요일×시간대 추천 발행 시간
+- [인스타 업종별 해시태그 자동 조합기](https://snsdam.com/hashtag-mixer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 대형·중형·소형·지역 태그 조합
+- [게시물 피드 미리보기](https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — [더보기] 접힘 기준선 확인
+- [일본 타겟 인스타 해시태그·캡션 생성기](https://snsdam.com/jp-insta-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [인스타그램 일본 타깃 좋아요·저장·공유 가이드](https://snsdam.com/blog/instagram-japan-like-save-share-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+
+---
+
+## 6. 페이스북 게시물·그룹 홍보 문구 생성기 — 모드 4종, 문구 3안
+
+**[페이스북 게시물·그룹 홍보 문구 생성기](https://snsdam.com/facebook-copy-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 페이지 소개·피드 게시물·그룹 공지·댓글 유도 질문 등 목적을 고르고, 이름과 혜택만 넣으면 **목적별 문구 3안**과 **CTA**, **해시태그**를 만들어 주는 무료 도구입니다. 톤 3종(친근하게·전문적으로·짧고 간결하게)과 유도 목적 5종(페이지 팔로우·댓글·메시지·그룹 가입·링크 방문)을 반영하고, **100%·최고·완벽** 같은 과장·금지 표현도 자동으로 점검합니다.
+
+### 6-1. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 홍보 문구 점수 100점 · S\~D 등급 · 예상 댓글 반응 |
+| 문구 | 문구 3안(안 A 핵심 직진형 · 안 B 이야기·신뢰형 · 안 C 참여·질문형) · CTA 문구 · 해시태그 |
+| 점검 | 과장·금지 표현 점검 · 혜택 명확성 · CTA·유도 · 해시태그 · 길이 최적화 |
+| 조언 | 맞춤 조언 4가지 |
+| 주문 연결 | 페이지 좋아요·팔로워, 게시물 좋아요, 댓글, 그룹멤버 상품으로 주문 직결 |
+
+점수 공식은 **혜택 명확성(30) + CTA·유도(25) + 해시태그(15) + 길이 최적화(15) − 과장 표현 감점(15)** 입니다. 예시 화면에서는 혜택·CTA가 빠진 초안이 54점(D)·과장 표현 2건·예상 댓글 반응 1.2%로 표시되고, 혜택과 CTA 한 줄을 넣은 안은 78점(B)으로 비교됩니다.
+
+### 6-2. 페이스북 문구 권장 규격표
+
+| 항목 | 권장 규격 | 주의할 점 |
+| --- | --- | --- |
+| 피드 게시물 | 80\~300자 | 첫 두 줄에 혜택·질문을 넣어야 [더 보기] 전에 읽힙니다. |
+| 페이지 소개 | 1\~2문장 | 무엇을 주는 페이지인지 + 팔로우 이유를 함께 적습니다. |
+| 그룹 공지 | 3\~5줄 | 환영 인사 · 규칙 · 참여 방법 순서로 쓰면 가입률이 좋습니다. |
+| 댓글 유도 질문 | 1\~2줄 · 선택지 | "1) 2) 3)" 같은 번호 선택지를 넣으면 댓글이 달리기 쉬워요. |
+| 해시태그 | 3\~5개 | 너무 많으면 스팸으로 인식될 수 있어요. 키워드 + 공통 태그 조합. |
+| 외부 링크 | 본문 마지막 1개 | 링크가 여러 개면 도달이 줄 수 있어요. 댓글에 몰아넣는 것도 방법입니다. |
+
+### 6-3. 이렇게 쓰면 안전합니다
+
+- **모드에 맞는 문구를 고릅니다.** 페이지 소개는 첫 방문자용, 피드 게시물은 일상 홍보용, 그룹 공지는 가입·참여 유도용, 질문 모드는 댓글 유도용입니다.
+- **첫 두 줄에 핵심을 둡니다.** 페이스북은 글이 길면 두 줄 뒤가 접힙니다.
+- **과장·확정 표현은 뺍니다.** 100%·최고·완벽·보장 같은 표현과 느낌표 남용은 광고 심사 거절이나 신고의 원인이 될 수 있습니다.
+- **입력값은 서버로 보내지 않습니다.** 문구 생성은 브라우저 안에서만 처리됩니다.
+
+### 6-4. 함께 쓰는 도구
+
+- [인스타 댓글·저장·DM 유도 CTA 생성기](https://snsdam.com/cta-generator?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [카카오톡 채널 웰컴메시지·공지 생성기](https://snsdam.com/kakao-channel-copy?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [인스타 업종별 해시태그 자동 조합기](https://snsdam.com/hashtag-mixer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [업로드 골든타임 스케줄러](https://snsdam.com/posting-time?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+
+---
+
+## 7. 오늘의집 집들이·스크랩 문구 생성기 — 공간 8종, 스타일 6종
+
+**[오늘의집 집들이·스크랩 문구 생성기](https://snsdam.com/ohou-content-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 공간 유형·평수·스타일·핵심 아이템을 고르면 **집들이 제목 5안**, **도입 2줄**, **스크랩 유도 문구**, **추천 태그 10개**를 만들어 원클릭으로 복사할 수 있는 무료 도구입니다.
+
+### 7-1. 입력 항목
+
+- **공간 유형 8종** — 거실·침실·주방·서재·베란다·아이방 등
+- **스타일 6종** — 미니멀 · 우드·내추럴 · 모던 · 빈티지 · 컬러풀 · 북유럽
+- **평수 · 핵심 아이템 · 타깃 · 추가 키워드** — 예: 18평, 원목 소파 테이블
+
+### 7-2. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 집들이 문구 점수 100점 · S\~D 등급 · 예상 스크랩 수 |
+| 문구 | 집들이 제목 5안 · 도입 2줄 · 스크랩 유도 문구 |
+| 태그 | 추천 태그 최대 10개 · 태그 커버리지 |
+| 점검 | 표현 점검(과장 표현·대가성 표기 안내) · 주의 표현 |
+| 조언 | 맞춤 조언 4가지 |
+| 주문 연결 | 오늘의집 콘텐츠 스크랩·상품찜·브랜드찜·콘텐츠 좋아요·장바구니 상품으로 주문 직결 |
+
+점수 공식은 **키워드 배치(30) + 제목 길이(20) + 도입·스크랩 유도(20) + 태그 구성(20) + 표현 점검(10)** 입니다. 예시 화면에서는 18평 거실·우드·내추럴 예시로, 제목에 공간·평수가 빠진 초안이 60점(C)·추천 태그 2개·제목 22자·주의 표현 1건으로 표시되고, 공간·평수·스타일을 앞에 배치한 안은 82점(B)으로 비교됩니다.
+
+### 7-3. 오늘의집 집들이 문구 규격표
+
+| 항목 | 권장 규격 | 주의할 점 |
+| --- | --- | --- |
+| 집들이 제목 | 25\~45자 | 앞쪽에 공간·평수·스타일을 배치하면 검색에 잘 걸립니다. |
+| 도입 문장 | 2줄 · 80자 내외 | 가장 만족한 변화 한 가지를 먼저 쓰면 끝까지 읽힙니다. |
+| 스크랩 유도 | 1문장 | "스크랩해 두고 천천히 구경해 주세요"처럼 부담 없이 유도합니다. |
+| 태그 | 8\~10개 | 공간·스타일·아이템·키워드를 고루 섞고 중복은 피하세요. |
+| 과장 표현 | 피하기 | 최고·1위·100% 같은 표현은 경험담으로 바꿔 쓰세요. |
+| 협찬 표기 | 필수 | 업체 제공·협찬 제품은 대가성 표기를 본문에 넣어야 합니다. |
+
+### 7-4. 함께 쓰는 도구
+
+- [상품명·썸네일 미리보기](https://snsdam.com/commerce-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 오늘의집·에이블리·지그재그 상품명 잘림과 100점 진단
+- [찜·알림받기 리워드 캠페인 문구 생성기](https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [인스타 댓글·저장·DM 유도 CTA 생성기](https://snsdam.com/cta-generator?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [오늘의집 콘텐츠 주문 가이드](https://snsdam.com/blog/ohouse-content-order-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+
+---
+
+## 8. 면세점 4곳 상품·브랜드 홍보문구 생성기 — 한국어·영어·요약
+
+**[면세점 4곳 상품·브랜드 홍보문구 생성기](https://snsdam.com/dutyfree-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 롯데·신라·신세계·현대백화점 면세점 중 하나를 고르고 카테고리·혜택·타깃을 넣으면 **한국어 홍보문구**, **영어 홍보문구**, **1줄 요약**을 만들어 주는 무료 도구입니다. 출국일·면세 한도·가격 변동·대가성 표기 주의사항 체크와 과장·금지 표현 경고까지 함께 확인합니다.
+
+### 8-1. 입력 항목
+
+- **면세점 4곳** — 롯데 · 신라 · 신세계 · 현대백화점 면세점. 면세점을 바꾸면 이용 지점 안내와 주문 직결 상품도 함께 바뀝니다.
+- **카테고리 8종** — 화장품·스킨케어 등
+- **타깃 3종** — 출국객 · 선물 · 재입고
+- **상품·브랜드명, 혜택·할인 포인트, 할인·프로모션 요약**
+
+### 8-2. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 면세점 문구 점수 100점 · S\~D 등급 · 체크 통과 항목 |
+| 문구 | 한국어 홍보문구 · 영어 홍보문구 · 1줄 요약 |
+| 점검 | 주의사항 체크 5종(출국일·출국장 안내, 과장·확정 표현, 입국 면세 한도, 가격·재고 변동, 대가성 표기) · 과장·금지 표현 점검 |
+| 조언 | 맞춤 조언 4가지 |
+| 주문 연결 | 면세점 상품찜·브랜드찜·장바구니 상품으로 주문 직결 |
+
+점수 공식은 **혜택·조건 명확성(30) + 출국·지점 안내(20) + 한·영 문구(20) + 주의사항 체크(20) − 과장 표현 감점(10)** 입니다. 예시 화면에서는 한국어만 있고 출국 정보가 없는 초안이 62점(C)·체크 통과 2개·과장 표현 1건·주의 항목 5개로 표시되고, 출국 정보와 영어 문구를 더한 안은 80점(B)으로 비교됩니다.
+
+### 8-3. 면세점 홍보문구 규격표
+
+| 항목 | 권장 규격 | 주의할 점 |
+| --- | --- | --- |
+| 한국어 문구 | 3\~4줄 · 150자 내외 | 첫 줄에 면세점 이름과 상품명을 함께 넣으면 검색에 잘 걸립니다. |
+| 영어 문구 | 2\~3줄 · 120자 내외 | 해외 고객을 위해 짧은 문장으로 나눠 씁니다. |
+| 혜택·할인 | 숫자로 짧게 | 조건(기간·수량·회원 등급)이 있으면 꼭 함께 적습니다. |
+| 출국 정보 | 1줄 | 출국일·공항·지점을 안내하면 구매 전 문의가 줄어듭니다. |
+| 면세 한도 | 참고 안내 | 입국 면세 한도는 달라질 수 있어 관세청 기준 확인을 안내하세요. |
+| 대가성 표기 | 필수 | 제공·협찬을 받았다면 "업체로부터 제품을 제공받았습니다"를 넣습니다. |
+
+### 8-4. 이렇게 쓰면 안전합니다
+
+- **출국일·이용 지점을 함께 안내합니다.** 면세점마다 이용 가능한 공항·지점이 달라 출국일과 지점을 함께 적으면 문의가 줄어듭니다.
+- **혜택은 조건까지 정확하게 적습니다.** 할인율·증정은 기간과 조건이 따르므로 환율·프로모션에 따라 달라질 수 있다는 한 줄을 넣으세요.
+- **면세 한도·대가성 표기를 확인합니다.** 입국 면세 한도는 관세청 안내를 확인하고, 제공·협찬 게시물은 대가성 표기를 넣어 주세요.
+- **장바구니 버튼은 롯데 면세점에만 있습니다.** 나머지 3곳에서는 상품찜·브랜드찜 버튼만 표시됩니다.
+- **입력값은 서버로 보내지 않습니다.** 문구 생성은 브라우저 안에서만 처리됩니다.
+
+### 8-5. 함께 쓰는 도구
+
+- [협찬·광고 표기 점검기](https://snsdam.com/ad-disclosure-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 대가성 표기 위치와 표준 문구
+- [찜·알림받기 리워드 캠페인 문구 생성기](https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [인스타 댓글·저장·DM 유도 CTA 생성기](https://snsdam.com/cta-generator?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+
+---
+
+## 9. 네이버 인플루언서 홈·팬 유도 점검기 — 100점 진단과 즉시 수정 제안
+
+**[네이버 인플루언서 홈·팬 유도 점검기](https://snsdam.com/naver-influencer-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 인플루언서 홈의 **한줄 소개, 주제 키워드, 키워드 챌린지 제목, 팬 유도 문구**를 그대로 붙여넣으면 100점 진단으로 등급(S\~D), 항목별 체크리스트 5개, 즉시 수정 제안을 보여 주는 무료 도구입니다.
+
+### 9-1. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 홈 진단 점수 100점 · S\~D 등급 · 항목별 점수 |
+| 항목 | 한줄 소개 25 · 주제 키워드 20 · 챌린지 제목 25 · 팬 유도 20 · 키워드 일관성 10 |
+| 점검 | 항목별 체크리스트 5개 · 키워드가 몇 곳에서 반복되는지 |
+| 제안 | 즉시 수정 제안(바로 붙여 넣을 수 있는 예시 문장) · 과장 표현·널리 쓰이는 키워드 경고 |
+| 조언 | 맞춤 조언 · 결과 복사 |
+| 주문 연결 | 네이버 실제 한국인 인플루언서 팬 상품으로 주문 직결 |
+
+예시 화면에서는 키워드가 한 곳에만 들어간 초안이 58점(D)·키워드 반복 1곳·수정 제안 4개·체크리스트 5개로 표시되고, 한줄 소개 7점·챌린지 제목 10점·팬 유도 4점·일관성 0점이 함께 나오며, 키워드를 고루 배치한 예시는 80점(B)으로 비교됩니다.
+
+### 9-2. 네이버 인플루언서 홈 점검 규격표
+
+| 항목 | 권장 규격 | 주의할 점 |
+| --- | --- | --- |
+| 홈 한줄 소개 | 15\~40자 | 주제 키워드 + 무엇을 주는지 + 방문 유도 표현을 함께 넣습니다. |
+| 주제 키워드 | 1\~3단어 | "일상·리뷰"처럼 너무 넓은 단어보다 "수원 카페"처럼 구체적으로 좁힙니다. |
+| 키워드 챌린지 제목 | 12\~32자 | 키워드 + 숫자·질문·혜택 요소를 섞으면 클릭이 잘 됩니다. |
+| 팬 유도 문구 | 1\~2문장 | "팬하기·구독·댓글" 같은 한 가지 유도 + 혜택 한 줄을 넣습니다. |
+| 키워드 일관성 | 2곳 이상 | 소개·챌린지·팬 유도 문구에 같은 키워드가 반복돼야 검색에 유리합니다. |
+| 과장 표현 | 피하기 | 100%·완벽·보장·최고 같은 표현은 신뢰를 떨어뜨릴 수 있습니다. |
+
+### 9-3. 함께 쓰는 도구
+
+- [블로그 상위노출 자가진단](https://snsdam.com/naver-blog-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 키워드 반복·분량·이미지·링크 100점 점검
+- [네이버 키워드 경쟁도](https://snsdam.com/naver-keyword?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 키워드 문서 수로 경쟁지수 계산
+- [지식iN 답변 상위노출·채택 점검기](https://snsdam.com/kin-answer-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+- [네이버 플레이스 소개글·대표키워드 5개 조합기](https://snsdam.com/place-profile-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)
+
+---
+
+## 10. 무료 도구를 안전하게 쓰는 4가지 수칙
+
+1. **비밀번호는 절대 넣지 않습니다.** 무료 도구는 인스타그램·유튜브·틱톡·네이버 계정에 로그인하지 않으며 비밀번호를 요구하지 않습니다.
+2. **입력값은 브라우저 안에서만 처리됩니다.** 문구 생성·진단은 서버로 보내지 않습니다. 예외는 홈페이지 SEO 진단의 주소 모드뿐이고, 이때도 공개 HTML만 읽으며 내부 주소는 차단합니다.
+3. **회원가입·로그인이 필요 없습니다.** 도구 페이지를 열면 바로 쓸 수 있고, 페이지를 닫으면 입력값이 남지 않습니다.
+4. **결과는 참고용입니다.** 점수·문구는 캠페인 성과·검색 노출·판매를 보장하지 않습니다. 과장·보장 표현은 각 도구의 표현 점검을 거쳐 다듬으세요.
+
+---
+
+## 11. 오늘 할 일 → 도구 → 다음 액션 흐름
+
+| 단계 | 확인할 것 | 쓰는 도구 | 다음 도구 |
+| --- | --- | --- | --- |
+| 1 | 내 홈페이지 기술 SEO 빈 항목 | [홈페이지 SEO 100점 진단](https://snsdam.com/website-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [블로그 상위노출 자가진단](https://snsdam.com/naver-blog-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 2 | 틱톡 해시태그·캡션·커버 문구 | [틱톡 해시태그·캡션·커버 문구](https://snsdam.com/tiktok-hashtag-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [게시물 피드 미리보기](https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 3 | 미국·영어권 인스타 캡션과 업로드 시간 | [미국·영어권 인스타 생성기](https://snsdam.com/us-insta-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [업로드 골든타임 스케줄러](https://snsdam.com/posting-time?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 4 | 페이스북 페이지·그룹 홍보 문구 | [페이스북 홍보 문구 생성기](https://snsdam.com/facebook-copy-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [인스타 CTA 생성기](https://snsdam.com/cta-generator?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 5 | 오늘의집 집들이 제목·태그·스크랩 유도 | [오늘의집 집들이 문구](https://snsdam.com/ohou-content-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [상품명·썸네일 미리보기](https://snsdam.com/commerce-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 6 | 면세점 한·영 홍보문구와 주의사항 | [면세점 홍보문구 생성기](https://snsdam.com/dutyfree-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [협찬·광고 표기 점검기](https://snsdam.com/ad-disclosure-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 7 | 찜·알림받기 이벤트 문구와 버튼 이름 | [찜·알림받기 이벤트 문구](https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 단가 확인 |
+| 8 | 네이버 인플루언서 홈 문구 | [인플루언서 홈·팬 유도 점검](https://snsdam.com/naver-influencer-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [네이버 키워드 경쟁도](https://snsdam.com/naver-keyword?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+
+핵심은 **문구를 먼저 도구로 점검해 다듬고, 그다음에 반응 상품으로 이어 가는 것**입니다.
+
+---
+
+## 12. 자주 묻는 질문
+
+**Q. 무료 도구는 회원가입이나 로그인이 필요한가요?**
+아닙니다. 74종 모두 로그인 없이 바로 쓸 수 있고, 인스타그램·유튜브·틱톡·네이버 계정 비밀번호를 요구하지 않습니다.
+
+**Q. 홈페이지 SEO 진단은 주소를 넣으면 서버가 페이지를 읽나요?**
+주소 모드는 공개된 홈페이지 HTML만 서버가 읽습니다. 로그인·쿠키가 필요한 페이지는 HTML 직접 붙여넣기 모드를 쓰면 붙여넣은 소스가 서버로 전송되지 않고 브라우저 안에서만 분석됩니다. localhost·사설 IP·내부 도메인은 안전을 위해 조회하지 않습니다.
+
+**Q. 홈페이지 SEO 점수가 높으면 검색 1위가 되나요?**
+아닙니다. 이 점수는 페이지 HTML에서 확인되는 기술 SEO 항목만 본 참고용 지표입니다. 실제 순위에는 콘텐츠 품질·백링크·검색 의도 일치도가 함께 작용합니다.
+
+**Q. 틱톡 해시태그는 몇 개가 적당한가요?**
+3\~8개가 적정합니다. 대형 1\~2개·중형 2\~3개·니치 2\~3개를 섞은 3·5·8개 세트 중 상황에 맞게 골라 복사하세요. 같은 태그를 반복하면 100점 진단에서 감점됩니다.
+
+**Q. 미국·영어권 인스타는 언제 올리는 게 좋나요?**
+미국 동부(ET) 저녁 7\~10시는 한국(KST) 다음 날 오전 9시\~낮 12시입니다. 서머타임 기간에는 1시간 이르게 바뀌므로 도구의 ET·PT·KST 시간 안내를 보고 정하세요.
+
+**Q. 스마트스토어는 '알림받기'가 없어졌다던데요?**
+2022년 10월 19일부터 네이버 스마트스토어는 '알림받기' 기능이 '찜'으로 통합되었습니다. 그래서 찜·알림받기 리워드 캠페인 문구 생성기는 스마트스토어 문구에 '알림받기' 대신 '찜'을 넣습니다.
+
+**Q. 면세점 문구에서 주의할 점은 무엇인가요?**
+출국일·출국장 안내, 과장·확정 표현, 입국 면세 한도, 가격·재고 변동, 대가성 표기 5가지를 주의사항 체크에서 점검합니다. 면세 한도와 가격은 관세청·각 면세점 안내를 확인하세요.
+
+**Q. 입력한 값과 결과가 저장되나요?**
+아닙니다. 무료 도구의 문구 생성·진단은 브라우저 안에서만 처리되고 서버에 저장하지 않습니다.
+
+---
+
+## 13. SNSDAM(SNS담) 서비스 이용 안내
+
+문구를 준비하고 채널 점검을 마쳤다면, SNSDAM(SNS담(sns담))은 인스타그램·유튜브·틱톡·쓰레드·페이스북·X(트위터)·텔레그램·네이버·카카오톡 채널·면세점·오늘의집·쇼핑·로컬까지 **284개 SNS 상품·100개 카테고리**를 1개당 단가 그대로 주문하는 SNS 활성화 서비스입니다.
+
+- **가격**: 모든 금액은 원화(KRW)로 표시합니다. 결제 금액은 수량 × 1개당 단가입니다.
+- **결제**: **24시간 무통장 자동입금·계좌이체 전용**입니다. 충전 페이지에서 입금자명과 금액을 신청한 뒤 계좌이체하면 24시간 자동으로 확인되어 잔액에 반영됩니다. 신용카드 결제는 운영하지 않습니다.
+- **고객지원**: 로그인 후 **1:1 티켓 문의 전용**으로 받습니다. 접수번호로 바로 확인해 드리며, 카카오톡 상담은 운영하지 않습니다.
+- **주문 안전성**: 주문에는 링크·아이디만 입력하며 계정 비밀번호는 절대 요구하지 않습니다. 리필(AS)을 지원하는 상품은 상품 카드의 리필 제공 표시로 확인할 수 있습니다.
+- **언론홍보**: 보도자료 기사 송출이 필요하면 [SNSDAM 언론홍보](https://snsdam.com/press?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 상품과 단가를 확인할 수 있습니다.
+
+### 참고 단가 (원화, 2026년 12월 27일 서비스 목록 기준)
+
+| 플랫폼 | 대표 상품 | 1,000개당 단가 (KRW) |
+| --- | --- | --- |
+| 인스타그램 | 실제 한국인 릴스 조회수 | 4,350원 |
+| 인스타그램 | 외국인 릴스 조회수 | 320원 |
+| 인스타그램 | 고품질 미국 팔로워 | 16,200원 |
+| 유튜브 | 유튜브 조회수 · 광고 트래픽(최소 1,000회) | 6,020원 |
+| 쓰레드 | 외국인 좋아요 | 5,570원 |
+| 네이버 | 실제 한국인 저장 | 70,000원 |
+| 네이버 | 실제 한국인 인플루언서 팬 | 180,000원 |
+| 오늘의집 | 실제 한국인 콘텐츠 스크랩 | 160,000원 |
+| 면세점 | 실제 한국인 상품찜 | 160,000원 |
+
+실제 주문 전에는 [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 실시간 단가와 최소 수량을 확인하세요. 74종 무료 도구의 분류·설명을 한 페이지에 정리한 [SNSDAM 무료 도구 가이드(GitHub Pages)](https://sinjomarketing.github.io/)도 함께 볼 수 있습니다.
+
+---
+
+### 마무리
+
+오늘 안에 점검할 수 있는 것은 두 가지입니다. [홈페이지 SEO 100점 진단기](https://snsdam.com/website-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 내 홈페이지 주소를 넣어 12항목 점수와 개선 우선순위 TOP 3를 확인해 보거나, [틱톡 해시태그·캡션·커버 문구 생성기](https://snsdam.com/tiktok-hashtag-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 다음 영상 키워드를 넣어 3·5·8개 태그 세트와 첫 3초 훅을 뽑아 보세요. 여덟 도구 모두 로그인 없이 무료입니다.
+
+---
+
+**참고 링크**
+- SNSDAM(SNS담) 공식 사이트 — https://snsdam.com/?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM(SNS담) 무료 도구 74종 허브 — https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 찜·알림받기 리워드 캠페인 문구 생성기 — https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 홈페이지 SEO·검색 유입 100점 진단기 — https://snsdam.com/website-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 틱톡 해시태그·캡션·커버 문구 생성기 — https://snsdam.com/tiktok-hashtag-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 미국·영어권 인스타 해시태그·캡션 생성기 — https://snsdam.com/us-insta-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 페이스북 게시물·그룹 홍보 문구 생성기 — https://snsdam.com/facebook-copy-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 오늘의집 집들이·스크랩 문구 생성기 — https://snsdam.com/ohou-content-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 면세점 4곳 상품·브랜드 홍보문구 생성기 — https://snsdam.com/dutyfree-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 네이버 인플루언서 홈·팬 유도 점검기 — https://snsdam.com/naver-influencer-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 글자수·SEO 체크 — https://snsdam.com/text-counter?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 블로그 상위노출 자가진단 — https://snsdam.com/naver-blog-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 네이버 키워드 경쟁도 — https://snsdam.com/naver-keyword?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 게시물 피드 미리보기 — https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 유튜브·릴스 제목 CTR 점수 체크기 — https://snsdam.com/ctr-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 틱톡 활동 데이터 분석기 — https://snsdam.com/tiktok-data-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 일본 타겟 인스타 해시태그·캡션 생성기 — https://snsdam.com/jp-insta-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 업로드 골든타임 스케줄러 — https://snsdam.com/posting-time?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 업종별 해시태그 자동 조합기 — https://snsdam.com/hashtag-mixer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 댓글·저장·DM 유도 CTA 생성기 — https://snsdam.com/cta-generator?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 카카오톡 채널 웰컴메시지·공지 생성기 — https://snsdam.com/kakao-channel-copy?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 상품명·썸네일 미리보기 — https://snsdam.com/commerce-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 마진·수수료 계산기 — https://snsdam.com/commerce-margin-calc?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 협찬·광고 표기 점검기 — https://snsdam.com/ad-disclosure-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 체험단 모집글·미션 가이드라인 생성기 — https://snsdam.com/reviewer-guide-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 지식iN 답변 상위노출·채택 점검기 — https://snsdam.com/kin-answer-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 네이버 플레이스 소개글·대표키워드 5개 조합기 — https://snsdam.com/place-profile-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- UTM 링크·QR 코드 생성기 — https://snsdam.com/utm-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 서비스 목록·단가 — https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 언론홍보 — https://snsdam.com/press?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 블로그 — https://snsdam.com/blog?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNS 마케팅 무료 도구 총정리 — https://snsdam.com/blog/snsdam-free-tools-26-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 오늘의집 콘텐츠 주문 가이드 — https://snsdam.com/blog/ohouse-content-order-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 틱톡 크리에이터 리워드 조건·수익화 조건 상세 — https://snsdam.com/blog/tiktok-creator-rewards-conditions?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타그램 일본 타깃 좋아요·저장·공유 가이드 — https://snsdam.com/blog/instagram-japan-like-save-share-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 네이버 키워드 경쟁도 분석 가이드 — https://snsdam.com/blog/naver-keyword-competition-analysis?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 무료 도구 가이드(GitHub Pages) — https://sinjomarketing.github.io/
