@@ -1,0 +1,411 @@
+X 헤더를 올렸는데 이름과 로고가 위아래에서 잘렸다면, 프로필 사진이 원형으로 잘려 로고 글자가 가려졌다면, 쇼츠 커버를 16:9로 올렸더니 홈·탐색에서 4:5 자동 썸네일로 바뀌었다면, 릴스 커버를 420×654로 만들어야 하는지 1080×1920으로 만들어야 하는지 헷갈린다면, 틱톡 커버는 몇 픽셀인지 찾아도 안 나온다면. 이런 질문은 문서를 읽는 것보다 **내 이미지를 넣고 점수와 경고를 바로 확인하는 편**이 빠릅니다.
+
+SNSDAM(SNS담(sns담)) 무료 도구는 2026년 12월 28일 81종에서 83종으로 늘었습니다. 새로 추가된 2종은 **X(트위터) 헤더·프로필 규격 검사·리사이즈**와 **쇼츠·릴스 세로 커버(썸네일) 규격 검사·리사이즈**입니다. 둘 다 이미지 규격 검사 도구로, 헤더 1500×500 · 프로필 400×400 · 쇼츠 2160×3840 · 릴스 420×654/1080×1920 · 틱톡 9:16 참고 규격을 공식 문서 기준으로 정리하고, 100점 점수·경고·안전영역 미리보기·권장 크기 저장까지 한 화면에서 처리합니다.
+
+83종 전체 목록은 [SNSDAM 무료 도구 83종 허브](https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 한 화면에, 마케팅 가이드는 [SNSDAM 블로그](https://snsdam.com/blog?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) 29편에 계속 정리되어 있습니다.
+
+SNSDAM(한글 표기 SNS담(sns담))은 인스타그램·유튜브·틱톡·쓰레드·X·네이버·카카오톡·페이스북·커머스·언론홍보까지 **무료 SNS 마케팅 도구 83종**과 **283개 SNS 상품·99개 카테고리**를 운영하는 SNS 활성화 서비스입니다. 무료 도구는 회원가입·로그인 없이 쓸 수 있고, 인스타그램·유튜브·틱톡 계정 비밀번호를 요구하지 않습니다. 입력한 값은 브라우저 안에서만 처리되며, 어느 도구도 글을 대신 게시하지 않습니다.
+
+---
+
+## 1. 무료 도구 83종 — 새로 추가된 2종 한눈에 보기
+
+2026년 12월 29일 기준 SNSDAM(SNS담(sns담)) 무료 도구는 83종입니다. 직전 81종 이후 새로 추가된 2종은 다음과 같습니다.
+
+| 카테고리 | 무료 도구 | 주소 |
+| --- | --- | --- |
+| 유튜브 | 쇼츠·릴스 세로 커버(썸네일) 규격 검사·리사이즈 — 2160×3840 9:16 자동 크롭 · 최소 높이 640px · 중앙 1:1 안전영역 · 플랫폼별 권장 크기 저장 | [snsdam.com/shorts-cover-check](https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 스레드·X | X(트위터) 헤더·프로필 규격 검사·리사이즈 — 헤더 1500×500 3:1 자동 크롭 · 상·하 60px 크롭 띠 · 안전 띠 1500×380 · 프로필 400×400 원형 잘림 · 2MB 경고 | [snsdam.com/x-header-check](https://snsdam.com/x-header-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+
+83종은 13개 카테고리로 나뉩니다.
+
+| 카테고리 | 개수 | 이번에 새로 더해진 도구 |
+| --- | --- | --- |
+| 인스타그램 | 18종 | — |
+| 유튜브 | 10종 | 쇼츠·릴스 세로 커버(썸네일) 규격 검사·리사이즈 |
+| 틱톡 | 3종 | — |
+| 네이버 | 11종 | — |
+| 카카오톡 | 4종 | — |
+| 커머스 | 17종 | — |
+| 스레드·X | 4종 | X(트위터) 헤더·프로필 규격 검사·리사이즈 |
+| 텔레그램 | 1종 | — |
+| WhatsApp | 1종 | — |
+| 체험단·협찬 | 5종 | — |
+| 언론·보도 | 1종 | — |
+| 광고·예산 | 2종 | — |
+| 공통·콘텐츠 | 6종 | — |
+
+18 + 10 + 3 + 11 + 4 + 17 + 4 + 1 + 1 + 5 + 1 + 2 + 6 = 83종입니다. 전체 목록과 바로가기는 [SNSDAM 무료 도구 83종 허브](https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 확인할 수 있고, 기존 도구 81종 사용법은 [SNS 마케팅 무료 도구 총정리](https://snsdam.com/blog/snsdam-free-tools-26-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)와 [유튜브 채널아트·쓰레드 첫 글·8개 플랫폼 변환 81종 가이드](https://velog.io/@sinjomarketing/snsdam-new-tools-81-youtube-banner-threads-crosspost-gonggu), [틱톡 해시태그·홈페이지 SEO·면세점 홍보문구 74종 가이드](https://velog.io/@sinjomarketing/snsdam-new-tools-74-tiktok-hashtag-website-seo-dutyfree), [SNSDAM 무료 도구 가이드(GitHub Pages)](https://sinjomarketing.github.io/)에 정리해 두었습니다.
+
+### 1-1. 신규 2종 한 장 비교
+
+| 도구 | 넣는 값 | 나오는 결과 |
+| --- | --- | --- |
+| X 헤더·프로필 검사 | 검사 모드(헤더 1500×500 / 프로필 400×400), 이미지(PNG·JPG·WebP·GIF), X 팔로워 목표 수량(기본 100명) | 100점 규격 진단, 해상도·비율·용량 경고, 안전 띠 1500×380·상·하 60px 크롭 띠·넓은/좁은 화면 미리보기, 프로필 원형 잘림·2MB 경고, 1500×500·400×400 PNG·JPG 저장 |
+| 쇼츠·릴스 세로 커버 검사 | 플랫폼 탭(유튜브 쇼츠 / 인스타 릴스 / 틱톡), 커버 이미지, 조회수 목표 수량(기본 1,000회) | 플랫폼별 100점 진단, 9:16 자동 크롭, 최소 높이·용량·형식 경고, 중앙 1:1 안전영역, 플랫폼 권장 크기 저장(2160×3840 · 1080×1920 · 420×654 · 720×1280) |
+
+두 도구 모두 **SAMPLE 예시 화면**으로 먼저 결과를 볼 수 있고, 내 이미지를 넣으면 예시가 실제 결과로 바뀝니다.
+
+---
+
+## 2. X(트위터) 헤더·프로필 규격 검사·리사이즈 — 1500×500 3:1 자동 크롭과 안전 띠 1500×380
+
+**[X(트위터) 헤더·프로필 규격 검사·리사이즈](https://snsdam.com/x-header-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 이미지를 올리면 **헤더 1500×500(3:1) 자동 크롭**, **상·하 60px 크롭 띠와 안전 띠 1500×380**, **넓은·좁은 화면 미리보기**, **프로필 400×400 원형 잘림·2MB 경고**를 한 번에 확인하고 **PNG·JPG로 저장**할 수 있는 무료 도구입니다.
+
+### 2-1. 입력 항목
+
+- **검사 모드** — `헤더 1500×500`(3:1 · 상·하 60px 크롭 띠 · 안전 띠 1500×380) 또는 `프로필 400×400`(1:1 · 원형 잘림 · 2MB 이하)을 고릅니다.
+- **이미지** — PNG·JPG·WebP·GIF를 클릭해서 고르거나 끌어다 놓습니다.
+- **X 팔로워 목표 수량** — 기본 100명. 아래 주문 직결 버튼의 수량에 반영됩니다.
+- **예시** — [예시 이미지로 보기] · [예시 넣기] · [지우기]. 예시는 가상으로 만든 샘플 이미지입니다.
+- 이미지는 **서버로 전송되지 않고 브라우저 안에서만** 처리되며, 원본 파일은 바뀌지 않습니다.
+
+### 2-2. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 100점 규격 점수 · S\~D 등급 (S 90+ · A 80+ · B 70+ · C 60+ · D 60 미만) |
+| 경고 | 세로 이미지, 3:1·1:1 비율 차이(%), 1500×500·400×400 미만, GIF 안내, 지원하지 않는 형식, 용량 |
+| 항목별 | 헤더: 권장 해상도 40 · 3:1 비율 30 · 파일 형식 15 · 파일 용량 15 / 프로필: 권장 해상도 40 · 1:1 비율 30 · 파일 용량 20 · 파일 형식 10 |
+| 미리보기 | 헤더: 전체 1500×500 · 안전 띠 1500×380 · 상·하 60px 크롭 띠 · 프로필 겹침(참고) / 프로필: 400×400 원본 + 원형 잘림 가이드 + 원형 미리보기 |
+| 화면별 | 넓은 화면 1500×500 전체 · 좁은 화면 1500×380 띠(가운데 76%) |
+| 저장 | 헤더 1500×500 PNG·JPG 저장 / 프로필 400×400 PNG·JPG 저장 |
+| 조언 | 맞춤 조언 · 확대 저장 안내 |
+| 주문 연결 | 트위터 외국인 팔로워·좋아요·리트윗·조회수 주문 직결 (수량 자동 보정) |
+
+### 2-3. X 헤더·프로필·게시물 이미지 규격표
+
+| 항목 | 공식 기준 | 주의할 점 |
+| --- | --- | --- |
+| 헤더 권장 크기 | 1500 × 500 px (3:1) | X 도움말 권장 헤더 크기입니다. |
+| 헤더 크롭 띠 | 상·하 각 60 px | 모니터 크기·브라우저에 따라 위 60px·아래 60px이 잘릴 수 있어요. |
+| 헤더 안전 띠 | 1500 × 380 px | 이름·로고·핵심 문구는 가운데 1500×380 안에 두세요. |
+| 헤더 형식 | JPEG · GIF · PNG | 움직이는 GIF는 헤더로 지원되지 않아요(정지 이미지로 표시). |
+| 헤더 용량 | 공식 제한 미공개 | 공식 상한은 없지만 5MB 이하 JPG 저장을 권장해요. |
+| 프로필 사진 | 400 × 400 px (1:1) | JPEG·GIF·PNG · 최대 2MB · 원형으로 잘려 보여요. |
+| 프로필 겹침 위치 | 공식 미공개 | 왼쪽 아래 겹침 표시는 참고용 가이드예요. |
+| 게시물 이미지 (한 장) | 2:1 \~ 3:4 비율이면 전체 표시 | 이 범위를 벗어나면 일부가 잘려 보일 수 있어요. |
+| 게시물 이미지 개수 | 최대 4장 | 여러 장을 올리면 격자로 배치돼요. |
+| 게시물 이미지 용량 | 장당 5MB 이하 (API 기준) | 움직이는 GIF는 15MB까지 (X 개발자 문서 미디어 업로드 기준). |
+
+표의 "공식 미공개"는 도구가 숫자를 임의로 만들지 않았다는 뜻입니다. 헤더 용량 제한과 프로필 겹침 위치는 X가 공식 수치를 공개하지 않아서 **참고용 가이드**로만 표시합니다.
+
+### 2-4. 헤더 100점 점수 공식과 예시 결과
+
+헤더 점수 100 = **권장 해상도 40**(1500×500 이상) + **3:1 비율 30** + **파일 형식 15** + **파일 용량 15**입니다.
+
+| 항목 | 배점 | 기준 |
+| --- | --- | --- |
+| 권장 해상도 | 40 | 1500×500 이상이면 40점. 작으면 부족한 비율만큼 부분 점수 |
+| 3:1 비율 | 30 | ±2.5% 이내 30점 · 5% 이내 22점 · 10% 이내 12점 · 그 밖 0점 |
+| 파일 형식 | 15 | PNG·JPG·WebP·GIF 지원 |
+| 파일 용량 | 15 | 5MB 이하 15점 · 10MB 이하 10점 · 그 이상 5점 |
+
+예시 헤더(1500×500 PNG 1.8MB · 3.00:1)로 [예시로 결과 보기]를 누르면 **100점(S)** 이 나오고, "헤더 규격을 충족해요"와 함께 "상·하 60px은 화면·브라우저에 따라 잘릴 수 있어요(안전 띠 1500×380)" 안내가 붙습니다.
+
+내 이미지가 3:1이 아니면 어떻게 되는지도 확인했습니다. 16:9인 **1920×1080 PNG**를 헤더 모드에 올리면 **70점(B)** 입니다. 권장 해상도는 40/40으로 만점이지만 3:1 비율은 0/30으로 "3:1 비율이 아니에요(40.7% 차이)" 경고가 뜨고, "1500×500 자동 크롭 결과를 저장하면 3:1 비율 경고가 사라져요"라는 조언이 함께 나옵니다. 형식 15/15 · 용량 15/15를 더해 70점이고, 저장 버튼으로 1500×500 PNG·JPG를 저장하면 경고가 사라집니다.
+
+### 2-5. 넓은 화면·좁은 화면 미리보기 — 안전 띠 1500×380이 중요한 이유
+
+X는 헤더 권장 크기 1500×500에서도 **위 60px·아래 60px이 모니터 크기와 브라우저에 따라 잘릴 수 있다**고 안내합니다. 60÷500은 12%씩이고 위아래를 합치면 24%입니다. 그래서 가운데 남는 **1500×380 띠**가 안전 띠이고, 좁은 화면 미리보기는 "가운데 76%"만 보여 줍니다.
+
+- **넓은 화면 · 1500×500 전체** — 큰 화면에서는 이미지 전체가 보입니다. 남는 영역은 배경 장식으로 채웁니다.
+- **좁은 화면 · 1500×380 띠** — 모니터 크기·브라우저에 따라 상·하 60px씩 잘려 가운데 1500×380만 보일 수 있습니다. 이름·로고는 이 띠 안에 둡니다.
+- **프로필 겹침(참고)** — 프로필 사진이 헤더 왼쪽 아래에 겹쳐 보일 수 있는 위치를 참고용으로 표시합니다. X가 공식 수치를 공개하지 않은 부분이라 "참고"로 표시됩니다. 중요한 글자는 이 자리를 피해 배치하세요.
+
+### 2-6. 프로필 400×400 — 원형 잘림과 2MB 경고
+
+프로필 점수 100 = **권장 해상도 40**(400×400 이상) + **1:1 비율 30** + **파일 용량 20**(2MB 이하) + **파일 형식 10**(JPEG·GIF·PNG)입니다.
+
+| 항목 | 배점 | 기준 |
+| --- | --- | --- |
+| 권장 해상도 | 40 | 400×400 이상이면 40점 |
+| 1:1 비율 | 30 | ±2.5% 이내 30점 · 5% 이내 22점 · 10% 이내 12점 |
+| 파일 용량 | 20 | 2MB 이하 20점 · 4MB 이하 8점 · 그 이상 0점 |
+| 파일 형식 | 10 | JPEG·GIF·PNG 10점 · WebP 5점 · 그 밖 0점 |
+
+예시 프로필(400×400 PNG 0.3MB)은 **100점(S)** 입니다. 1920×1080 PNG를 프로필 모드에 올리면 **70점(B)** 으로, "1:1 정사각형이 아니에요(77.8% 차이)" 경고와 함께 400×400 자동 크롭 저장을 안내합니다.
+
+프로필은 원형으로 잘려 보입니다. 정사각형 400×400에서 원 밖 모서리는 가려지므로 **얼굴·로고는 가운데 원 안에** 두고, 도구의 원형 미리보기로 잘리지 않는지 확인하세요. 움직이는 GIF는 프로필에서 움직이지 않아 정지 PNG·JPG를 권장합니다.
+
+### 2-7. 이렇게 쓰면 안전합니다
+
+- **이름·로고는 안전 띠 1500×380 안에** — 상·하 60px은 화면에 따라 잘릴 수 있어요.
+- **프로필 사진은 400×400 · 2MB 이하** — 400×400 JPG 저장으로 용량을 줄일 수 있어요. 움직이는 GIF는 프로필에서 움직이지 않습니다.
+- **왼쪽 아래 프로필 겹침을 피하세요** — X 미공개 · 참고용 가이드입니다.
+- **이미지는 서버로 보내지 않습니다** — 크롭·리사이즈·저장은 브라우저 안에서만 처리됩니다.
+
+### 2-8. 함께 쓰는 도구
+
+- [쓰레드·X(트위터) 첫 글 후킹·해시태그·답글 유도 생성기](https://snsdam.com/threads-post-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — X 280자 기준 첫 줄 후킹 5종
+- [쓰레드·X(트위터) 연속글 자동 분할기](https://snsdam.com/thread-splitter?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — X 280자(한글 가중치) 분할
+- [SNS 이미지 규격 자르기·리사이저](https://snsdam.com/image-resizer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 3:1·1:1 등 다른 비율로 자르기
+- [유튜브·릴스 제목 CTR 점수 체크기](https://snsdam.com/ctr-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 제목 100점 진단
+- [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — X 상품 단가 확인
+
+### 2-9. X(트위터) 관련 상품 단가 (2026년 12월 29일 기준)
+
+| 상품 | 단가 (1,000개당) | 최소 주문 수량 | 서비스 평균 완료시간 |
+| --- | --- | --- | --- |
+| 트위터 외국인 팔로워 | 23,500원 | 2개 | 19분 |
+| 트위터 외국인 좋아요 | 8,220원 | 2개 | 11분 |
+| 트위터 외국인 리트윗 | 40,200원 | 5개 | 10분 |
+| 트위터 외국인 조회수 | 160원 | 100회 | 2분 |
+
+---
+
+## 3. 쇼츠·릴스 세로 커버(썸네일) 규격 검사·리사이즈 — 2160×3840·420×654·1080×1920
+
+**[쇼츠·릴스 세로 커버(썸네일) 규격 검사·리사이즈](https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)** 는 커버 이미지를 올리고 **유튜브 쇼츠 · 인스타 릴스 · 틱톡** 탭을 고르면 **9:16 자동 크롭**, **플랫폼 권장 크기 저장**, **해상도·비율·용량 경고**, **중앙 1:1 안전영역**을 한 번에 확인할 수 있는 무료 도구입니다.
+
+### 3-1. 입력 항목
+
+- **플랫폼 탭** — `유튜브 쇼츠`(2160×3840 · 9:16) / `인스타 릴스`(1080×1920 · 420×654) / `틱톡`(9:16 참고 · 비공식). 탭을 바꾸면 기준·저장 버튼·주문 직결 상품이 함께 바뀝니다.
+- **커버 이미지** — PNG·JPG·WebP를 클릭해서 고르거나 끌어다 놓습니다. 업로드 안내 기준 최대 30MB.
+- **조회수 목표 수량** — 기본 1,000회. 주문 직결 버튼의 수량에 반영됩니다.
+- **예시** — [예시 커버로 보기] · [예시 넣기] · [지우기]. 예시는 가상으로 만든 샘플 이미지입니다.
+- 이미지는 **서버로 전송되지 않고 브라우저 안에서만** 처리되며, 원본 파일은 바뀌지 않습니다.
+
+### 3-2. 결과 항목
+
+| 구분 | 결과 항목 |
+| --- | --- |
+| 점수 | 플랫폼별 항목 합계 100점 · S\~D 등급 (S 90+ · A 80+ · B 70+ · C 60+ · D 60 미만) |
+| 경고 | 9:16 비율 차이(%), 최소 높이·최소 해상도 미달, 16:9 → 4:5 자동 썸네일 대체, 용량 초과, 형식 |
+| 항목별 | 유튜브: 해상도 35 · 9:16 비율 30 · 최소 높이 640px 15 · 용량 50MB 10 · 형식 10 / 인스타: 해상도 30 · 비율 25 · 용량 8MB 20 · 형식 15 · 도움말 최소 420×654 10 / 틱톡: 참고 해상도 30 · 9:16 비율 30 · 영상 최소 720×1280 25 · 형식 15 |
+| 미리보기 | 9:16 전체 화면 · 중앙 1:1 안전영역(참고용 · 인스타 릴스·틱톡 탭) |
+| 저장 | 유튜브 2160×3840 PNG·JPG / 인스타 1080×1920 JPG · 420×654 JPG·PNG / 틱톡 1080×1920 JPG·PNG · 720×1280 JPG |
+| 조언 | 맞춤 조언 · 확대 저장 안내 (예: 원본 1920×1080 → 2160×3840로 3.6배 확대 저장) |
+| 주문 연결 | 유튜브 조회수·한국인 조회수·한국인 좋아요·외국인 구독자 / 인스타 한국인·외국인 릴스 조회수 / 틱톡 조회수·좋아요 주문 직결 |
+
+### 3-3. 유튜브 쇼츠 커버 규격표
+
+| 항목 | 공식 기준 | 주의할 점 |
+| --- | --- | --- |
+| 권장 크기 | 2160 × 3840 px (9:16) | 세로 영상 썸네일의 권장 해상도입니다. |
+| 최소 크기 | 높이 640 px 이상 | 최소 높이 640px보다 작으면 올릴 수 없어요. |
+| 형식 | JPG · PNG | 다른 형식은 저장 버튼으로 변환하세요. |
+| 최대 용량 | 컴퓨터 50MB 이하 | 쇼츠 맞춤 썸네일은 컴퓨터의 YouTube Studio에서 올려요. |
+| 16:9 썸네일 주의 | 4:5 자동 썸네일로 대체 | 세로 영상에 16:9 썸네일을 올리면 홈·탐색·구독 페이지에서 자동 생성 4:5 썸네일로 바뀝니다(내 썸네일은 시청 피드·시청 기록·비모바일에서만 표시). |
+
+### 3-4. 인스타 릴스 커버 규격표 — 420×654와 1080×1920이 둘 다 있는 이유
+
+| 항목 | 공식 기준 | 주의할 점 |
+| --- | --- | --- |
+| 앱 도움말 권장 | 420 × 654 px (1:1.55) | Instagram 도움말의 커버 사진 권장 크기입니다. |
+| Meta API 기준 | 9:16 권장 · 1080 × 1920 | JPEG · 8MB 이하 · sRGB. 9:16이 아니면 가운데 9:16 직사각형으로 잘라 씁니다. |
+| 피드 공유 시 | 가운데 1:1 정사각형 | 릴스를 피드에 공유하면 중앙 1:1 영역이 커버로 쓰여요. 제목·얼굴은 중앙 1:1 안에 두세요. |
+| 프로필 그리드 | 비율 공식 미공개 | 중앙 1:1 안전영역은 참고용 가이드예요. |
+| 업로드 후 수정 | 커버 수정 불가 안내 | Instagram 도움말은 올린 뒤 커버 사진을 수정할 수 없다고 안내합니다. 미리 확인하고 올리세요. |
+
+두 수치는 서로 다른 문서에서 나온 공식 값입니다. 앱에서 직접 올릴 때는 도움말의 **420×654(1:1.55)**, 자동 게시(API)는 **9:16 · 1080×1920 · JPEG · 8MB 이하**입니다. 420×654(1:1.55)는 API로 올리면 가운데 9:16만 쓰여 좌우가 26px씩 잘립니다(420×654 → 368×654). 자동 게시라면 1080×1920도 함께 준비하세요.
+
+### 3-5. 틱톡 커버 규격표
+
+| 항목 | 공식 기준 | 주의할 점 |
+| --- | --- | --- |
+| 커버 픽셀 규격 | 공식 미공개 | 틱톡 도움말은 영상 프레임에서 커버를 고르는 방법만 안내합니다. |
+| 영상 최소 해상도 | 720 × 1280 px (9:16) | TikTok 웹 업로드 기준 최소 해상도입니다. |
+| 참고 권장 크기 | 1080 × 1920 px (비공식) | 영상 최소 기준을 바탕으로 한 참고용 저장 크기예요. |
+| 중앙 1:1 | 비공식 · 참고용 | 프로필·검색 그리드에서 덜 잘리도록 중앙 1:1 안에 제목·얼굴을 두세요. |
+
+### 3-6. 플랫폼별 100점 점수 공식과 예시 결과
+
+**유튜브 쇼츠 100** = 해상도 35(2160×3840) + 9:16 비율 30 + 최소 높이 640px 15 + 용량 50MB 10 + 형식 10(JPG·PNG)
+**인스타 릴스 100** = 해상도 30(1080×1920) + 비율 25(9:16 또는 1:1.55) + 용량 8MB 20 + 형식 15(JPEG) + 도움말 최소 420×654 10
+**틱톡 100** = 참고 해상도 30(1080×1920) + 9:16 비율 30 + 영상 최소 720×1280 25 + 형식 15(JPG·PNG·WebP)
+
+| 플랫폼 | 비율 배점 기준 |
+| --- | --- |
+| 공통 | ±2.5% 이내 만점 · 5% 이내 22점(인스타 18점) · 10% 이내 12점(인스타 10점) · 그 밖 0점 |
+
+- **예시 커버(유튜브 기본 탭 · 2160×3840 PNG 3.5MB)** — [예시 커버로 보기]를 누르면 **100점(S)** 이 나오고, "쇼츠 커버 규격을 충족해요 · 9:16 · 2160×3840 · 3.5MB" 안내와 함께 "쇼츠 썸네일은 컴퓨터의 YouTube Studio에서 올려요" 안내가 붙습니다.
+- **16:9 가로 이미지(1920×1080 PNG)를 유튜브 쇼츠 탭에 올리면 45점(D)** — 해상도 10/35 · 9:16 비율 0/30(216% 차이) · 최소 높이 15/15 · 용량 10/10 · 형식 10/10입니다. "16:9 가로 썸네일은 세로 영상에서 4:5 자동 썸네일로 대체돼요" 경고와 "원본 1920×1080 → 2160×3840로 3.6배 확대 저장" 안내가 나옵니다.
+- **같은 1920×1080 PNG를 인스타 릴스 탭에 올리면 57점(D)** — 해상도 17/30 · 비율 0/25(216% 차이) · 용량 20/20 · 형식 10/15(PNG는 API에서 JPEG만 받음) · 도움말 최소 10/10입니다.
+- **1080×1920 JPEG**는 인스타 릴스 탭에서 **100점(S)**, 틱톡 탭에서도 **100점(S)** 입니다.
+
+### 3-7. 중앙 1:1 안전영역과 16:9 → 4:5 자동 대체
+
+- **유튜브 쇼츠** — 세로 영상에 16:9 사용자 썸네일을 올리면 홈·탐색·구독 페이지에서는 **자동 생성 4:5 썸네일**로 바뀝니다. 내 썸네일은 시청 피드·시청 기록·비모바일에서만 보입니다. 2160×3840(9:16) 저장을 권장합니다. 쇼츠 탭에서는 중앙 1:1 버튼이 비활성화되고 "쇼츠는 9:16 세로 커버가 기준이에요"라고 안내합니다.
+- **인스타 릴스** — 피드에 공유하면 **가운데 1:1 정사각형**이 커버로 쓰입니다. 1080×1920 기준 **y 420\~1500**이 중앙 1:1 안전영역입니다. 제목·얼굴은 이 안에 두세요.
+- **틱톡** — 공식 커버 픽셀 규격이 없어 1080×1920은 영상 최소 720×1280을 바탕으로 한 참고 규격이고, 중앙 1:1도 비공식 가이드로 표시합니다.
+
+### 3-8. 이렇게 쓰면 안전합니다
+
+- **쇼츠는 9:16으로 올리세요** — 16:9 썸네일은 홈·탐색·구독에서 4:5 자동 썸네일로 대체돼요. 2160×3840 저장을 권장합니다.
+- **릴스는 중앙 1:1 안에 제목·얼굴을** — 피드에 공유하면 가운데 1:1 정사각형이 커버로 쓰여요. 1080×1920 저장을 권장합니다.
+- **틱톡은 공식 커버 규격이 없어요** — 1080×1920은 영상 최소 720×1280을 바탕으로 한 참고 규격이에요. 중앙 1:1도 비공식 가이드예요.
+- **릴스 커버는 올리기 전에 정하세요** — Instagram 도움말은 올린 뒤 커버 사진 수정이 안 된다고 안내합니다.
+- **이미지는 서버로 보내지 않습니다** — 크롭·리사이즈·저장은 브라우저 안에서만 처리됩니다.
+
+### 3-9. 함께 쓰는 도구
+
+- [릴스·쇼츠 안전영역 검사기](https://snsdam.com/reels-safezone?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 9:16 화면에서 UI에 가려지는 영역 확인
+- [유튜브·릴스 제목 CTR 점수 체크기](https://snsdam.com/ctr-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 쇼츠·릴스·틱톡 제목 100점 진단
+- [유튜브 채널아트·배너 규격 검사·리사이즈](https://snsdam.com/youtube-banner-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 16:9 채널아트 안전영역 1235×338
+- [쇼츠·릴스 대본 시간 & 3초 훅 계산기](https://snsdam.com/shorts-script-timer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 예상 읽기 시간·3초 훅 진단
+- [릴스 첫 3초 후킹 문구·자막 생성기](https://snsdam.com/reels-hook?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 첫 3초 자막 8종
+- [릴스·쇼츠 자막(SRT)·유튜브 챕터 생성기](https://snsdam.com/subtitle-srt-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — .srt 파일 즉시 다운로드
+
+### 3-10. 쇼츠·릴스·틱톡 관련 상품 단가 (2026년 12월 29일 기준)
+
+| 상품 | 단가 (1,000개당) | 최소 주문 수량 | 서비스 평균 완료시간 |
+| --- | --- | --- | --- |
+| 유튜브 조회수 | 5,980원 | 1,000회 | 9시간 47분 |
+| 유튜브 한국인 조회수 | 40,300원 | 500회 | 6시간 57분 |
+| 유튜브 한국인 좋아요 | 7,240원 | 10개 | 4분 |
+| 유튜브 외국인 구독자 | 158,400원 | 10명 | 1시간 46분 |
+| 인스타그램 실제 한국인 릴스 조회수 | 4,330원 | 100회 | 약 5분 |
+| 인스타그램 외국인 릴스 조회수 | 320원 | 100회 | 약 17분 |
+| 틱톡 외국인 조회수 | 370원 | 100회 | 10분 |
+| 틱톡 외국인 좋아요 | 3,970원 | 10개 | 26분 |
+
+---
+
+## 4. 프로필 꾸미기 → 커버 올리기 → 반응 준비 3단계 흐름
+
+| 단계 | 순서 | 확인할 것 | 쓰는 도구 |
+| --- | --- | --- | --- |
+| 1 | X 프로필 정리 | 헤더 1500×500 · 안전 띠 1500×380 · 프로필 400×400 · 2MB | [X 헤더·프로필 규격 검사](https://snsdam.com/x-header-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 2 | 쇼츠·릴스·틱톡 커버 만들기 | 2160×3840 · 1080×1920 · 420×654 · 중앙 1:1 | [쇼츠·릴스 세로 커버 검사](https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 3 | 첫 글·제목 다듬기 | X 280자 첫 줄 후킹 · 쇼츠 제목 CTR | [쓰레드·X 첫 글 후킹](https://snsdam.com/threads-post-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) · [제목 CTR 점수 체크](https://snsdam.com/ctr-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 4 | 올린 뒤 반응 준비 | 조회수·좋아요·리트윗·구독자 | [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+
+핵심은 **이미지 규격과 안전영역을 먼저 도구로 점검해 다듬고, 그다음에 반응 상품으로 이어 가는 것**입니다.
+
+---
+
+## 5. 무료 도구를 안전하게 쓰는 4가지 수칙
+
+1. **비밀번호는 절대 넣지 않습니다.** 무료 도구는 인스타그램·유튜브·틱톡·X 계정에 로그인하지 않으며 비밀번호를 요구하지 않습니다.
+2. **입력값은 브라우저 안에서만 처리됩니다.** 이미지 크롭·리사이즈·저장·규격 진단 모두 서버로 보내지 않습니다. 주문 직결 버튼을 쓸 때만 판매 목록을 조회합니다.
+3. **회원가입·로그인이 필요 없습니다.** 도구 페이지를 열면 바로 쓸 수 있고, 페이지를 닫으면 입력값이 남지 않습니다.
+4. **결과는 참고용입니다.** 점수와 경고는 공식 문서 기준의 규격 검사기이며, 플랫폼 정책에 따라 달라질 수 있으니 업로드 화면의 안내도 함께 확인하세요.
+
+---
+
+## 6. 오늘 할 일 → 도구 → 다음 액션 흐름
+
+| 단계 | 확인할 것 | 쓰는 도구 | 다음 도구 |
+| --- | --- | --- | --- |
+| 1 | X 헤더 안전 띠 1500×380·프로필 400×400 | [X 헤더·프로필 규격 검사](https://snsdam.com/x-header-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [쓰레드·X 첫 글 후킹 생성기](https://snsdam.com/threads-post-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 2 | X 프로필 링크 추적 | [UTM 링크·QR 코드 생성기](https://snsdam.com/utm-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 3 | 쇼츠 커버 2160×3840·4:5 대체 경고 | [쇼츠·릴스 세로 커버 검사](https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [유튜브 태그·제목 SEO 검사기](https://snsdam.com/youtube-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 4 | 릴스 커버 중앙 1:1·1080×1920 | [쇼츠·릴스 세로 커버 검사](https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [릴스·쇼츠 안전영역 검사기](https://snsdam.com/reels-safezone?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 5 | 쇼츠·릴스 제목 클릭률 | [제목 CTR 점수 체크기](https://snsdam.com/ctr-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [업로드 골든타임 스케줄러](https://snsdam.com/posting-time?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 6 | 같은 원고를 여러 플랫폼 규격으로 | [8개 플랫폼 동시 변환기](https://snsdam.com/sns-crosspost-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) | [게시물 피드 미리보기](https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+
+---
+
+## 7. 자주 묻는 질문
+
+**Q. 무료 도구는 회원가입이나 로그인이 필요한가요?**
+아닙니다. 83종 모두 로그인 없이 바로 쓸 수 있고, 인스타그램·유튜브·틱톡·X 계정 비밀번호를 요구하지 않습니다.
+
+**Q. X 헤더 안전 띠 1500×380은 어떻게 나온 숫자인가요?**
+X 도움말 권장 헤더 크기 1500×500에서 상·하 60px씩 잘릴 수 있다고 안내하기 때문에, 500 − 60 − 60 = 380입니다. 60px은 500px의 12%씩이고, 가운데 남는 76%가 1500×380 띠입니다. 이름·로고·핵심 문구는 이 안에 두세요.
+
+**Q. 왼쪽 아래 프로필 겹침 가이드는 공식인가요?**
+아니요. X는 헤더 위에 프로필 사진이 겹치는 위치를 공식 수치로 공개하지 않습니다. 도구의 왼쪽 아래 표시는 참고용 가이드이며, 화면에서 [프로필 겹침(참고)] 버튼으로 확인할 수 있습니다.
+
+**Q. X 프로필 사진 규격은 무엇인가요?**
+X 도움말 기준 400×400(1:1), JPEG·GIF·PNG, 최대 2MB이며 원형으로 잘려 보입니다. 움직이는 GIF는 프로필에서 재생되지 않아요. 2MB를 넘으면 400×400 JPG 저장으로 용량을 줄일 수 있습니다.
+
+**Q. X 게시물 이미지는 어떻게 올려야 하나요?**
+X 기준 한 장 이미지는 2:1\~3:4 비율이면 전체가 표시되고, 한 게시물에 최대 4장, 장당 5MB 이하(개발자 문서 미디어 업로드 기준 · 움직이는 GIF 15MB)입니다. 도구의 게시물 이미지 참고표에서 한 번에 확인할 수 있습니다.
+
+**Q. 쇼츠 커버를 16:9로 올리면 어떻게 되나요?**
+YouTube 공식 안내 기준 세로 영상에 16:9 사용자 썸네일을 올리면 홈·탐색·구독 페이지에서는 자동 생성 4:5 썸네일로 바뀝니다. 내 썸네일은 시청 피드·시청 기록·비모바일에서만 보여요. 2160×3840(9:16)으로 저장해 올리세요.
+
+**Q. 인스타 릴스 커버는 420×654인가요, 1080×1920인가요?**
+둘 다 공식 문서에 있습니다. Instagram 도움말은 커버 사진 권장 크기를 420×654(1:1.55)로 안내하고, Meta API 레퍼런스는 9:16 권장, JPEG·8MB 이하·sRGB로 안내합니다. API는 9:16이 아니면 가운데 9:16으로 잘라 쓰고, 피드에 공유하면 가운데 1:1 정사각형을 커버로 씁니다. 이 도구는 1080×1920 JPG와 420×654 JPG·PNG 저장을 모두 제공합니다.
+
+**Q. 릴스 커버는 올린 뒤 수정할 수 있나요?**
+Instagram 도움말은 올린 뒤 커버 사진을 수정할 수 없다고 안내합니다. 그래서 올리기 전에 중앙 1:1 안전영역과 비율·용량을 확인하세요.
+
+**Q. 틱톡 커버 규격은 몇 픽셀인가요?**
+틱톡은 공식 커버 픽셀 규격을 공개하지 않습니다. 틱톡 웹 업로드 기준 영상 최소 해상도 720×1280을 바탕으로 9:16 참고 규격 1080×1920을 저장할 수 있고, 중앙 1:1 안내도 비공식(참고) 가이드로 표시합니다.
+
+**Q. 입력한 값과 이미지가 저장되나요?**
+아닙니다. 무료 도구의 이미지 처리·크롭·리사이즈·저장·규격 진단은 브라우저 안에서만 처리되고 서버에 저장하지 않습니다.
+
+---
+
+## 8. SNSDAM(SNS담) 서비스 이용 안내
+
+규격과 안전영역을 준비하고 커버를 올렸다면, SNSDAM(SNS담(sns담))은 인스타그램·유튜브·틱톡·쓰레드·페이스북·X(트위터)·텔레그램·네이버·카카오톡 채널·면세점·오늘의집·예스24·쇼핑·로컬까지 **283개 SNS 상품·99개 카테고리**를 1개당 단가 그대로 주문하는 SNS 활성화 서비스입니다.
+
+- **가격**: 모든 금액은 원화(KRW)로 표시합니다. 결제 금액은 수량 × 1개당 단가입니다.
+- **결제**: **24시간 무통장 자동입금·계좌이체 전용**입니다. 충전 페이지에서 입금자명과 금액을 신청한 뒤 계좌이체하면 24시간 자동으로 확인되어 잔액에 반영됩니다. 신용카드 결제는 운영하지 않습니다.
+- **고객지원**: 로그인 후 **1:1 티켓 문의 전용**으로 받습니다. 접수번호로 바로 확인해 드리며, 카카오톡 상담은 운영하지 않습니다.
+- **주문 안전성**: 주문에는 링크·아이디만 입력하며 계정 비밀번호는 절대 요구하지 않습니다. 리필(AS)을 지원하는 상품은 상품 카드의 리필 제공 표시로 확인할 수 있습니다.
+- **언론홍보**: 보도자료 기사 송출이 필요하면 [SNSDAM 언론홍보](https://snsdam.com/press?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 상품과 단가를 확인할 수 있습니다.
+
+### 참고 단가 (원화, 2026년 12월 29일 서비스 목록 기준)
+
+| 플랫폼 | 대표 상품 | 1,000개당 단가 (KRW) |
+| --- | --- | --- |
+| 인스타그램 | 실제 한국인 릴스 조회수 | 4,330원 |
+| 인스타그램 | 외국인 릴스 조회수 | 320원 |
+| 인스타그램 | 고품질 미국 팔로워 | 16,100원 |
+| 인스타그램 | 실제 한국인 좋아요 | 20,000원 |
+| 유튜브 | 유튜브 조회수 · 광고 트래픽(최소 1,000회) | 5,980원 |
+| 유튜브 | 유튜브 한국인 좋아요 | 7,240원 |
+| 쓰레드 | 외국인 좋아요 | 5,530원 |
+| 쓰레드 | 외국인 팔로워 | 8,550원 |
+| X(트위터) | 외국인 팔로워 | 23,500원 |
+| 네이버 | 실제 한국인 플레이스 저장 | 70,000원 |
+| 네이버 | 실제 한국인 인플루언서 팬 | 180,000원 |
+| 오늘의집 | 실제 한국인 상품찜 | 160,000원 |
+| 면세점 | 실제 한국인 상품찜 | 160,000원 |
+| 예스24 | 실제 한국인 카트 담기 | 300,000원 |
+
+실제 주문 전에는 [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 실시간 단가와 최소 수량을 확인하세요. 83종 무료 도구의 분류·설명을 한 페이지에 정리한 [SNSDAM 무료 도구 가이드(GitHub Pages)](https://sinjomarketing.github.io/)도 함께 볼 수 있습니다.
+
+---
+
+### 마무리
+
+오늘 안에 점검할 수 있는 것은 두 가지입니다. [X 헤더·프로필 규격 검사](https://snsdam.com/x-header-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 내 헤더나 프로필 이미지를 올려 100점 점수와 안전 띠 1500×380·원형 잘림을 확인해 보거나, [쇼츠·릴스 세로 커버 검사](https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 쇼츠·릴스 커버를 넣어 9:16 비율과 중앙 1:1 안전영역을 확인해 보세요. 두 도구 모두 로그인 없이 무료입니다.
+
+---
+
+**참고 링크**
+- SNSDAM(SNS담) 공식 사이트 — https://snsdam.com/?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM(SNS담) 무료 도구 83종 허브 — https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- X(트위터) 헤더·프로필 규격 검사·리사이즈 — https://snsdam.com/x-header-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 쇼츠·릴스 세로 커버(썸네일) 규격 검사·리사이즈 — https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 쓰레드·X(트위터) 첫 글 후킹·해시태그·답글 유도 생성기 — https://snsdam.com/threads-post-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 쓰레드·X(트위터) 연속글 자동 분할기 — https://snsdam.com/thread-splitter?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 유튜브 채널아트·배너 규격 검사·리사이즈 — https://snsdam.com/youtube-banner-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 릴스·쇼츠 안전영역 검사기 — https://snsdam.com/reels-safezone?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 유튜브·릴스 제목 CTR 점수 체크기 — https://snsdam.com/ctr-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 유튜브 태그 추출·제목 SEO 검사기 — https://snsdam.com/youtube-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 유튜브 썸네일·제목 비교기 — https://snsdam.com/yt-thumbnail-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 유튜브 썸네일·수익창출 계산기 — https://snsdam.com/youtube-tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 쇼츠·릴스 대본 시간 & 3초 훅 계산기 — https://snsdam.com/shorts-script-timer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 릴스 첫 3초 후킹 문구·자막 생성기 — https://snsdam.com/reels-hook?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 릴스·쇼츠 자막(SRT)·유튜브 챕터 생성기 — https://snsdam.com/subtitle-srt-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNS 이미지 규격 자르기·리사이저 — https://snsdam.com/image-resizer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 게시물 피드 미리보기 — https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 피드 3열 미리보기 — https://snsdam.com/insta-grid?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 카드뉴스·파노라마 분할기 — https://snsdam.com/insta-carousel?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 프로필 바이오·링크 문구 생성기 — https://snsdam.com/insta-bio-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 줄바꿈 변환기 — https://snsdam.com/insta-caption?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 해시태그·금지어·노출 제한 체크기 — https://snsdam.com/insta-tag-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 업종별 해시태그 자동 조합기 — https://snsdam.com/hashtag-mixer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 통합 참여율 ER 진단기 — https://snsdam.com/engagement-rate?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 추천탭 노출 점수 진단기 — https://snsdam.com/explore-score?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 섀도우밴·도달 급락 자가진단기 — https://snsdam.com/shadowban-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 업로드 골든타임·주간 발행 스케줄러 — https://snsdam.com/posting-time?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 원고 1개 → 8개 플랫폼 복사용 동시 변환기 — https://snsdam.com/sns-crosspost-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 글자수 세기·SEO 체크기 — https://snsdam.com/text-counter?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- UTM 링크·QR 코드 생성기 — https://snsdam.com/utm-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 서비스 목록·단가 — https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 언론홍보 — https://snsdam.com/press?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 블로그 — https://snsdam.com/blog?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNS 마케팅 무료 도구 총정리 — https://snsdam.com/blog/snsdam-free-tools-26-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 릴스·쇼츠 안전영역 업로드 체크리스트 — https://snsdam.com/blog/reels-safezone-upload-checklist?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 유튜브 제목·태그 SEO 검사 가이드 — https://snsdam.com/blog/youtube-title-tag-seo-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 캡션·해시태그 도달 가이드 — https://snsdam.com/blog/instagram-caption-hashtag-reach?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 무료 도구 가이드(GitHub Pages) — https://sinjomarketing.github.io/
