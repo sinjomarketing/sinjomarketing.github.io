@@ -1,0 +1,509 @@
+인스타 게시물을 올린 직후 어떤 반응을 먼저 준비해야 할지, 스토리 이미지가 9:16이 맞는지, G마켓·옥션 상품명이 100byte 안에 들어가는지, 에이블리·지그재그 상품명이 목록에서 어디서 잘리는지 — 이런 질문은 감으로 정하지 말고 **숫자와 점수로 먼저 확인하는 편**이 빠릅니다.
+
+SNSDAM(SNS담(sns담)) 무료 도구는 2026년 12월 30일 89종에서 91종을 거쳐 **93종**으로 늘었습니다. 오늘(2026년 12월 31일) 기준 새로 더해진 **신규 4종**은 **인스타 추천탭 도전 패키지 매칭 · 주문 타이머(`/explore-challenge-helper`)**, **인스타 스토리 규격 검사 · 9:16 비율 맞추기(`/insta-story-check`)**, **오픈마켓 상품명 · 특가 문구 생성기(`/openmarket-promo-helper`)**, **패션 앱 상품명 · 알림 문구 생성기(`/fashion-platform-helper`)** 입니다. 앞의 두 개는 인스타 게시물 준비를, 뒤의 두 개는 오픈마켓·패션 앱 상품 등록 문구를 한 화면에서 끝냅니다.
+
+93종 전체 목록은 [SNSDAM 무료 도구 93종 허브](https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 한 화면에, 마케팅 가이드는 [SNSDAM 블로그](https://snsdam.com/blog?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) 31편에 계속 정리되어 있습니다. 서비스와 단가는 [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 볼 수 있습니다.
+
+SNSDAM(한글 표기 SNS담(sns담))은 인스타그램·유튜브·틱톡·쓰레드·X·네이버·카카오톡·페이스북·커머스·언론홍보까지 **무료 SNS 마케팅 도구 93종**과 **285개 SNS 상품·100개 카테고리**를 운영하는 SNS 활성화 서비스입니다. 무료 도구는 회원가입·로그인 없이 쓸 수 있고, 인스타그램·유튜브·틱톡 계정 비밀번호를 요구하지 않습니다. 입력한 값은 브라우저 안에서만 처리되며, 어느 도구도 글을 대신 게시하지 않습니다.
+
+---
+
+## 1. 무료 도구 93종 — 오늘의 신규 4종 한눈에 보기
+
+2026년 12월 31일 기준 SNSDAM(SNS담(sns담)) 무료 도구는 **93종**(13개 카테고리)입니다. 12월 30일 89종에서 91종(인스타그램 2종)과 93종(커머스 2종)을 거쳐 늘어난 4종이 오늘 소개할 도구입니다.
+
+| 카테고리 | 무료 도구 | 주소 |
+| --- | --- | --- |
+| 인스타그램 | 인스타 추천탭 도전 패키지 매칭 · 주문 타이머 — 패키지 3종 비교·매칭 · 업로드 30분 카운트다운 · 커스텀 댓글 3줄 도우미 · 주문 전 체크리스트 6항목 | [snsdam.com/explore-challenge-helper](https://snsdam.com/explore-challenge-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 인스타그램 | 인스타 스토리 규격 검사 · 9:16 비율 맞추기 — 9:16·해상도·용량·형식 판정 · 1080×1920·1440×2560 저장 · 안전영역·스토리 UI 목업 | [snsdam.com/insta-story-check](https://snsdam.com/insta-story-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 커머스 | 오픈마켓 상품명 · 특가 문구 생성기 — G마켓·옥션 100byte · 11번가 한글 50자 점검 · 상품명 후보 4안 · 할인·쿠폰 배지 · 타임특가·빅스마일데이 카피 · 관심상품·장바구니 유도 문구 4안 | [snsdam.com/openmarket-promo-helper](https://snsdam.com/openmarket-promo-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+| 커머스 | 패션 앱 상품명 · 알림 문구 생성기 — 에이블리·지그재그·29CM·W컨셉 상품명 태그 조합 4안 · 사이즈·체형 가이드 3안 · 룩북 한 줄 3안 · 재입고·쿠폰·라이브 알림 유도 9안 | [snsdam.com/fashion-platform-helper](https://snsdam.com/fashion-platform-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) |
+
+12월 30일 89종 이후 93종까지 더해진 4종을 번호와 함께 정리하면 다음과 같습니다.
+
+| 번호 | 무료 도구 | 핵심 기능 |
+| --- | --- | --- |
+| 90 | 인스타 추천탭 도전 패키지 매칭 · 주문 타이머 (`/explore-challenge-helper`) | 체험형 3,900원 · 사진형 4,500원 · 릴스형 8,900원 3종 비교·매칭, 절약액·할인율, 업로드 30분 카운트다운, 커스텀 댓글 3줄, 체크리스트 6항목 |
+| 91 | 인스타 스토리 규격 검사 · 9:16 비율 맞추기 (`/insta-story-check`) | 9:16·해상도·용량·형식 통과/주의/불합격 판정, 꽉 채우기 크롭·여백(블러)·여백(단색)으로 1080×1920·1440×2560 저장, 안전영역 14%·35%·6%와 스토리 UI 목업 |
+| 92 | 오픈마켓 상품명 · 특가 문구 생성기 (`/openmarket-promo-helper`) | G마켓·옥션 ESM+ 100byte(한글 50자) · 11번가 한글 50자 점검, 상품명 후보 4안, 할인율·쿠폰 후 최종가, 할인·쿠폰 배지 문구 4개, 타임특가·빅스마일데이 카피 6개, 유도 문구 4안 |
+| 93 | 패션 앱 상품명 · 알림 문구 생성기 (`/fashion-platform-helper`) | 에이블리(100자·목록 28자 잘림)·지그재그(한글·영어·숫자만)·29CM·W컨셉 상품명 태그 조합 4안, 점검, 사이즈·체형 가이드 3안, 룩북 한 줄 3안, 재입고·쿠폰·라이브 알림 유도 각 3안 |
+
+### 1-1. 89종 → 93종, 무엇이 늘었나
+
+무료 도구는 13개 카테고리로 나뉩니다. 12월 30일 89종 때와 비교하면 **인스타그램 19 → 21(+2)**, **커머스 18 → 20(+2)** 가 늘었고 나머지 카테고리는 그대로입니다.
+
+| 카테고리 | 89종(12/30) | 93종(12/31) | 증감 |
+| --- | --- | --- | --- |
+| 인스타그램 | 19 | 21 | +2 |
+| 유튜브 | 12 | 12 | 0 |
+| 틱톡 | 3 | 3 | 0 |
+| 네이버 | 12 | 12 | 0 |
+| 카카오톡 | 5 | 5 | 0 |
+| 커머스 | 18 | 20 | +2 |
+| 스레드·X | 4 | 4 | 0 |
+| 텔레그램 | 1 | 1 | 0 |
+| WhatsApp | 1 | 1 | 0 |
+| 체험단·협찬 | 5 | 5 | 0 |
+| 언론·보도 | 1 | 1 | 0 |
+| 광고·예산 | 2 | 2 | 0 |
+| 공통·콘텐츠 | 6 | 6 | 0 |
+| 합계 | 89 | 93 | +4 |
+
+### 1-2. 함께 바뀐 것 — `/insta-unfollow` v3
+
+같은 날 [인스타 언팔 확인 사이트](https://snsdam.com/insta-unfollow?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)가 v3로 업데이트됐습니다. 인스타그램·스레드·X(트위터)·틱톡 **4탭 올인원**으로, 플랫폼별 공식 내보내기 데이터 받는 법을 **단계별 가이드(인스타 15단계 · 스레드 10단계 · X 7단계 · 틱톡 6단계)** 로 안내합니다. 스레드·X·틱톡은 샘플 120명(건) 체험 화면으로 먼저 결과를 확인할 수 있습니다. 공식 내보내기 `.zip`을 그대로 올리면 맞팔 안 하는 사람 · 나를 언팔한 사람 · 나만 팔로우(비맞팔) · 상대만 팔로우를 나눠 보여 주고, 로그인·비밀번호 없이 브라우저 안에서만 분석합니다(서버 전송 0).
+
+### 1-3. 4종 도구 한 장 비교
+
+| 도구 | 넣는 값 | 바로 나오는 결과 |
+| --- | --- | --- |
+| 추천탭 도전 (`/explore-challenge-helper`) | 게시물 유형(사진·릴스·가볍게 체험), 업로드 시각, 댓글 3줄, 게시물 링크 | 패키지 3종 매칭(3,900원·4,500원·8,900원), 단품 합계 대비 절약액·할인율, 30분 카운트다운, 체크리스트 6항목 |
+| 스토리 검사 (`/insta-story-check`) | JPG·PNG 스토리 이미지(또는 예시 이미지 1920×1080) | 9:16·해상도·용량·형식 통과/주의/불합격 판정, 9:16 변환 3모드, 1080×1920·1440×2560 저장, 안전영역·스토리 UI 목업 |
+| 오픈마켓 문구 (`/openmarket-promo-helper`) | 플랫폼(G마켓·옥션·11번가), 상품명 초안, 카테고리, 핵심 키워드 최대 5개, 정상가·할인가·쿠폰 | 상품명 후보 4안, 100byte·제한 기호·중복 단어 점검, 할인율·쿠폰 후 최종가, 배지 문구 4개, 특가 카피 6개, 유도 문구 4안 |
+| 패션 앱 문구 (`/fashion-platform-helper`) | 플랫폼(에이블리·지그재그·29CM·W컨셉), 아이템·브랜드·핏·소재·컬러·사이즈·타겟·무드·프로모션 | 상품명 태그 조합 4안, 글자수·목록 잘림·특수문자·중복 단어 점검, 사이즈·체형 가이드 3안, 룩북 한 줄 3안, 알림 유도 9안 |
+
+---
+
+## 2. 인스타 추천탭 도전 패키지 매칭 · 주문 타이머(`/explore-challenge-helper`) — 3종 패키지 비교와 업로드 30분 카운트다운
+
+[인스타 추천탭 도전 패키지 매칭 · 주문 타이머](https://snsdam.com/explore-challenge-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)는 게시물 유형(사진·릴스·가볍게 체험)만 고르면 추천탭 도전 패키지 3종 중 맞는 구성과 단품 합계 대비 절약액·할인율을 바로 비교해 주는 도구입니다. 업로드 30분 카운트다운으로 주문 타이밍을 잡고, 커스텀 댓글 3줄 작성 도우미와 주문 전 체크리스트 6항목까지 한 화면에서 끝냅니다.
+
+### 2-1. 한 화면에서 하는 일 (4단계)
+
+1. **게시물 유형 선택** — 사진 게시물은 사진형, 릴스(영상)는 릴스형, 댓글 없이 가볍게는 체험형을 고릅니다.
+2. **패키지·할인 비교** — 3종 구성표와 단품 합계 대비 절약액·할인율을 보고 선택한 패키지를 확인합니다.
+3. **업로드 시각 · 30분 타이머** — 업로드 시각을 넣거나 [지금 업로드 시작]을 눌러 남은 시간을 확인합니다.
+4. **댓글 3줄 · 체크리스트 · 주문** — 커스텀 댓글 3줄을 쓰고 체크리스트 6항목을 확인한 뒤 패키지 주문으로 이동합니다.
+
+입력한 업로드 시각·댓글·링크는 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.
+
+### 2-2. 3종 패키지 비교표 — 체험형 3,900원 · 사진형 4,500원 · 릴스형 8,900원
+
+| 패키지 | 결제 금액 | 단품 합계 | 절약액 (할인율) | 구성 | 댓글 |
+| --- | --- | --- | --- | --- | --- |
+| 체험형 (댓글X) | 3,900원 | 5,089원 | 1,189원 (23.4%) | 6종 | 없음 |
+| 사진형 | 4,500원 | 5,265원 | 765원 (14.5%) | 6종 | 커스텀 댓글 3 |
+| 릴스형 | 8,900원 | 10,555원 | 1,655원 (15.7%) | 8종 | 커스텀 댓글 3 |
+
+- 절약액 = 단품 합계 − 패키지 가격
+- 할인율(%) = 절약액 ÷ 단품 합계 × 100 (소수 첫째 자리 반올림)
+- 단품 합계·절약액·할인율·구성 수량은 서비스 상세 설명의 원문 값 기준입니다.
+
+### 2-3. 패키지 구성 상세 — 1차 외국인 선작업 → 2차 한국인 후작업
+
+| 구분 | 체험형 (3,900원 · 6종 · 댓글X · 노출 비보장) | 사진형 (4,500원 · 6종 · 사진 게시물 전용) | 릴스형 (8,900원 · 8종 · 릴스 전용) |
+| --- | --- | --- | --- |
+| 1차 · 선작업 (주문 즉시 시작) | 외국인 좋아요 200 · 외국인 릴스 조회수 1,000 · 외국인 게시물 저장 300 · 외국인 게시물 공유 100 | 외국인 좋아요 500 · 외국인 게시물 저장 500 · 외국인 게시물 공유 200 · 외국인 게시물 리포스트 50 · 한국인 커스텀 댓글 3 | 외국인 좋아요 500 · 외국인 릴스 조회수 3,000 · 외국인 게시물 저장 500 · 외국인 게시물 공유 200 · 외국인 게시물 리포스트 50 · 한국인 커스텀 댓글 3 |
+| 2차 · 후작업 (선작업 완료 후 자동 시작) | 한국인 좋아요 100 · 한국인 릴스 조회수 500 | 한국인 좋아요 150 | 한국인 좋아요 150 · 한국인 릴스 조회수 1,000 |
+
+같은 게시물에 좋아요·조회수가 겹쳐 누락되지 않도록, 외국인 선작업 완료 후 한국인 후작업이 자동으로 이어서 진행됩니다. 패키지는 **1회 결제 · 링크 1개 · 수량 1 고정**이며 결제 금액은 3,900원·4,500원·8,900원 중 선택한 금액 1회만 차감됩니다.
+
+### 2-4. 업로드 30분 카운트다운 — "업로드 30분 이내 주문 권장" 기준
+
+업로드 시각을 직접 선택하거나 [지금 업로드 시작]을 누르면 그 순간이 업로드 시각이 되어 **30:00 카운트다운**이 시작됩니다. 기준은 서비스 원문 **"업로드 30분 이내 주문 권장"** 입니다. 화면에 표시되는 **0\~10분 권장 · 10\~30분 마감 임박 · 30분 초과 경과** 구간은 서비스 원문을 기준으로 도구가 자체 표시하는 참고 구간입니다.
+
+### 2-5. 커스텀 댓글 3줄 도우미
+
+사진형·릴스형에 포함된 **한국인 커스텀 댓글 3줄**을 쓰는 칸입니다. 칭찬·감성 / 공감·대화 / 짧은 응원 3가지 톤의 예시 문구를 복사해 쓰거나 내 문장으로 바꿀 수 있습니다.
+
+- 1줄당 댓글 1개, 최대 3줄
+- `@아이디`와 `#해시태그`는 입력할 수 없습니다
+- 비워 두면 주문서에 **기본 응원 댓글 3줄**이 자동으로 사용됩니다
+- 체험형 패키지는 댓글이 포함되지 않습니다(댓글X)
+
+### 2-6. 주문 전 체크리스트 6항목
+
+| 항목 | 확인 내용 |
+| --- | --- |
+| 게시물 링크 형식 | `/p/…` 사진 · `/reel/…` 릴스 — 이 게시물 주소 형식이 맞는지 |
+| 공개 계정 상태 | 비공개 계정은 작업이 불가합니다 |
+| 게시물 유형에 맞는 패키지 | 사진=사진형 · 릴스=릴스형 · 체험형=댓글X |
+| 수량 1 고정 | 1회 결제 · 링크 1개 · 결제 금액은 1회만 차감 |
+| 노출 비보장 확인 | 추천탭 노출은 보장되지 않으며 미노출 사유 환불이 불가함을 확인 |
+| 진행 현황 확인 | [주문내역] → [처리 내역 보기]에서 1차/2차 항목별로 확인 |
+
+### 2-7. 이렇게 쓰면 안전합니다
+
+- **유형부터 맞춥니다** — 사진 게시물은 사진형, 릴스(영상)는 릴스형, 댓글 없이 가볍게는 체험형입니다. 유형이 맞지 않으면 작업이 원활하지 않을 수 있습니다.
+- **입력한 내용은 브라우저 안에서만** — 업로드 시각·댓글·링크 입력값은 서버로 전송되지 않고 이 화면에서만 계산됩니다. 비밀번호·로그인 정보는 묻지 않습니다.
+- **추천탭 노출은 보장되지 않습니다** — 패키지는 초반 반응을 빠르게 쌓기 위한 구성입니다. 추천탭(탐색 탭) 노출을 보장하지 않으며 미노출 사유로는 환불되지 않습니다.
+- **함께 쓰는 도구** — [추천탭 노출 점수 진단기](https://snsdam.com/explore-score?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 저장·공유·참여율 기반 S\~D 등급을, [해시태그·금지어 점검기](https://snsdam.com/insta-tag-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 해시태그 개수·중복·주의 태그를, [인스타 편의기능 4종 통합 허브](https://snsdam.com/insta-kit?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 해시태그 추천·소개글·업로드 시간표·릴스 캡션을 이어서 확인할 수 있습니다.
+
+### 2-8. 추천탭·인스타 관련 상품 단가 (2026년 12월 31일 기준)
+
+| 상품 | 단가 (1,000개당) | 최소 주문 수량 | 서비스 평균 완료시간 |
+| --- | --- | --- | --- |
+| 인스타그램 추천탭 상위노출 [게시물 전용] | 26,100원 | 100개 | 평균 47분 |
+| 인스타그램 추천탭 상위노출 유지 | 92,300원 | 100개 | 평균 22시간 42분 |
+| 인스타그램 실제 한국인 좋아요 | 20,100원 | 10개 | 약 11분 |
+| 인스타그램 실제 한국인 좋아요 (이벤트) | 16,100원 | 10개 | 4분 |
+| 인스타그램 실제 한국인 릴스 조회수 | 4,350원 | 100회 | 평균 8분 |
+| 인스타그램 외국인 릴스 조회수 | 320원 | 100회 | 5분 |
+| 인스타그램 실제 한국인 팔로워 | 166,500원 | 10명 | 7분 |
+
+실제 주문 전에는 [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 실시간 단가와 최소 수량을 확인하세요.
+
+---
+
+## 3. 인스타 스토리 규격 검사 · 9:16 비율 맞추기(`/insta-story-check`) — 1080×1920 저장과 안전영역·스토리 UI 목업
+
+[인스타 스토리 규격 검사 · 9:16 비율 맞추기](https://snsdam.com/insta-story-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)는 스토리 이미지를 올리면 원본 해상도·비율·용량·형식을 공식 기준으로 검사해 **통과 / 주의 / 불합격**으로 판정합니다. 16:9·3:4·4:5 사진은 꽉 채우기 크롭 / 여백(블러) / 여백(단색)으로 **1080×1920 · 1440×2560** 에 맞춰 저장하고, 안전영역(상단 14%·하단 35%·좌우 6%)과 스토리 UI 목업으로 가림 영역까지 확인할 수 있습니다. 이미지는 서버로 전송되지 않고 브라우저 안에서만 처리됩니다.
+
+### 3-1. 어떤 이미지가 통과하는가 — 공식 기준 3종
+
+| 기준 | 내용 |
+| --- | --- |
+| Meta Business Help Center | 9:16 비율 · 권장 1080×1920 · 최소 600×1067 · JPG/PNG · 최대 30MB |
+| Meta Ads Guide (Instagram Stories 이미지) | 1440×2560 · 최소 너비 500px · 비율 허용오차 1% · 최대 30MB · 세이프존 상단 14% / 하단 35% / 좌우 6% · 링크 스티커 하단 20% 여유(참고) |
+| Meta for Developers IG User Media(API 업로드) | JPEG · 8MB 이하 · sRGB · 9:16 |
+
+도구는 이 세 기준을 함께 병기해 원본 해상도·비율·용량·형식을 판정합니다.
+
+### 3-2. 통과 / 주의 / 불합격 판정 — 1920×1080은 216% 벗어나 주의
+
+예시 이미지(1920×1080)를 불러오면 16:9 비율이 9:16 기준에서 **216% 벗어남 → 주의** 판정이 나옵니다. 이어서 9:16 변환 설정에서 모드와 저장 해상도·형식을 고른 뒤 저장하면 됩니다.
+
+### 3-3. 9:16 변환 3모드와 저장 해상도 (1080×1920 · 1440×2560)
+
+| 모드 | 동작 |
+| --- | --- |
+| 꽉 채우기 크롭 | 가운데 기준으로 9:16을 채웁니다 |
+| 여백(블러) | 원본을 확대·블러한 배경 위에 원본 전체를 올립니다 |
+| 여백(단색) | 선택한 배경색 위에 원본 전체를 비율 그대로 넣습니다 |
+
+저장 해상도는 **1080×1920**(권장) 또는 **1440×2560**(광고 권장)이고, 형식은 JPG·PNG입니다. 미리보기의 세이프존·링크 여유·스토리 UI 목업은 미리보기에만 표시되고 저장 이미지에는 포함되지 않습니다.
+
+### 3-4. 안전영역 14%·35%·6%와 스토리 UI 목업 — 광고 기준 보수 가이드
+
+상단 14% · 하단 35% · 좌우 6% 비우기는 Meta Ads Guide의 Instagram Stories(광고) 기준입니다. 일반 유기 스토리는 Meta가 공식 세이프존 수치를 공개하지 않아, 이 도구는 광고 기준을 **보수적 가이드**로 보여 줍니다. 링크 스티커 등 하단 UI를 위한 **하단 20%** 여유는 참고용입니다.
+
+프로필 아이콘·진행 바·메시지·좋아요 아이콘·링크 스티커가 세이프존을 가릴 수 있으므로, 글자·로고는 세이프존 밖으로 두고 미리보기 목업으로 겹침을 먼저 확인하세요.
+
+### 3-5. 8MB를 넘으면 — API 업로드 기준(JPEG·sRGB·9:16)
+
+앱으로 직접 올리는 일반 스토리는 최대 30MB까지 가능하지만, Meta for Developers의 IG User Media(API 업로드) 안내는 **JPEG · 8MB 이하 · sRGB · 9:16** 입니다. 8MB를 넘으면 9:16 JPG(품질 92%)로 다시 저장해 용량을 줄이는 것을 권장합니다.
+
+### 3-6. 이렇게 쓰면 안전합니다
+
+1. **이미지 올리기** — JPG·PNG를 고르거나 [예시 이미지로 보기]로 가상 샘플(1920×1080)을 불러옵니다.
+2. **판정 확인 · 9:16 변환** — 해상도·비율·용량·형식을 확인하고 모드·해상도·형식을 고릅니다.
+3. **안전영역 확인 · 저장** — 세이프존·스토리 UI 목업을 겹쳐 보고 1080×1920·1440×2560으로 저장합니다.
+
+스토리 이미지는 브라우저 캔버스 안에서만 검사·변환·저장되며 업로드한 파일은 어디에도 저장되지 않습니다.
+
+### 3-7. 함께 쓰는 도구와 인스타·스토리 관련 상품 단가 (2026년 12월 31일 기준)
+
+- [릴스·쇼츠 안전영역 검사기](https://snsdam.com/reels-safezone?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 9:16 사진 위에 플랫폼 UI 자리를 겹쳐 글자·얼굴 가림 확인
+- [SNS 이미지 규격 자르기·리사이저](https://snsdam.com/image-resizer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 인스타 1:1·4:5, 릴스·쇼츠 9:16, 유튜브 16:9로 잘라 저장
+- [인스타·틱톡 게시물 피드 미리보기](https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 더보기 접힘 기준선(125자)과 틱톡 아이콘·자막 겹침 확인
+- [숏폼 영상 규격 검사기 — 쇼츠·릴스·틱톡](https://snsdam.com/shorts-video-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 해상도·비율·길이(3분/20분/30분)·용량·추정 비트레이트 판정·9:16 미리보기
+- [쇼츠·릴스 세로 커버 규격 검사·리사이즈](https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 2160×3840 9:16·420×654·중앙 1:1 안전영역
+
+| 상품 | 단가 (1,000개당) | 최소 주문 수량 | 서비스 평균 완료시간 |
+| --- | --- | --- | --- |
+| 인스타그램 외국인 스토리 조회수 | 5,660원 | 100회 | 평균 3분 (AS 없음) |
+| 인스타그램 실제 한국인 릴스 조회수 | 4,350원 | 100회 | 평균 8분 |
+| 인스타그램 외국인 릴스 조회수 | 320원 | 100회 | 5분 |
+| 인스타그램 실제 한국인 좋아요 | 20,100원 | 10개 | 약 11분 |
+| 인스타그램 실제 한국인 좋아요 (이벤트) | 16,100원 | 10개 | 4분 |
+| 인스타그램 실제 한국인 팔로워 | 166,500원 | 10명 | 7분 |
+
+---
+
+## 4. 오픈마켓 상품명 · 특가 문구 생성기(`/openmarket-promo-helper`) — G마켓·옥션 100byte · 11번가 한글 50자 점검
+
+[오픈마켓 상품명 · 특가 문구 생성기](https://snsdam.com/openmarket-promo-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)는 G마켓·옥션·11번가 상품 등록 문구를 한 번에 만들어 주는 도구입니다. 플랫폼을 고르고 상품명·카테고리·핵심 키워드·정상가·할인가·쿠폰 혜택을 넣으면 플랫폼 한도에 맞춘 **상품명 후보 4안**과 입력 상품명 점검, 할인율·쿠폰 후 최종가, 할인·쿠폰 배지 문구, 타임특가·빅스마일데이 한 줄 카피, 관심상품·장바구니 유도 문구 4안을 만들어 원클릭으로 복사할 수 있습니다.
+
+### 4-1. 플랫폼별 상품명 규격 — G마켓·옥션 100byte, 11번가 한글 50자
+
+| 플랫폼 | 상품명 기준 |
+| --- | --- |
+| G마켓 (ESM+) | 상품명 100byte — 한글 50자 · 영문·숫자 100자 (검색용+프로모션용 합산) |
+| 옥션 (ESM+) | 상품명 100byte — 한글 50자 · 영문·숫자 100자 (검색용+프로모션용 합산) |
+| 11번가 | 한글 50자 · 영문·숫자 100자 (공백 포함) |
+
+G마켓·옥션(ESM+) 공통으로 제한 기호는 저장 시 삭제되고, 프로모션명(오늘만특가·올킬 등)과 배송 키워드(스마일배송·빠른배송)는 입력이 제한됩니다. 같은 단어는 3회 미만으로 쓰는 것이 기준입니다.
+
+### 4-2. 입력 항목과 4단계 사용법
+
+1. **플랫폼 선택** — G마켓·옥션·11번가 중 등록할 플랫폼을 고릅니다.
+2. **상품 정보 입력** — 상품명 초안(0byte / 100byte 실시간 표시), 카테고리(마지막 단어를 상품명에 활용), 핵심 키워드(쉼표 구분 · 최대 5개), 쿠폰·추가 혜택(예: 3,000원 / 10%), 정상가, 할인가·특가를 적습니다.
+3. **문구 만들기** — 상품명 4안·점검 결과·할인 배지·특가 카피·관심상품 유도 문구를 생성합니다.
+4. **복사해 등록** — 마음에 드는 문구를 복사해 판매자센터의 상품명·홍보문구·기획전 문구에 붙여 넣습니다.
+
+입력한 내용은 서버로 전송되지 않고 브라우저 안에서만 문구를 만듭니다.
+
+### 4-3. 결과 6가지 — 상품명 4안 · 점검 · 최종가 · 배지 · 특가 카피 · 유도 문구 4안
+
+- **플랫폼 한도에 맞춘 상품명 후보 4안**
+- **입력한 상품명 점검** — 한도 · 제한 기호 · 중복 단어 · 금지·주의 표현 · 핵심 키워드 포함 여부를 100점으로 평가
+- **할인율 · 쿠폰 후 최종가**
+- **할인 · 쿠폰 배지 문구 4개**
+- **타임특가 한 줄 카피 · 빅스마일데이 한 줄 카피** (특가 카피 6개)
+- **관심상품 · 장바구니 유도 문구 4안**
+
+문구마다 [복사] 버튼이 있고, 유도 문구 전체 복사 · 전체 문구 복사 · 다시 만들기 기능도 있습니다.
+
+### 4-4. 예시로 보는 결과 — 스테인리스 보온병 500ml는 37/100byte · 점검 100점
+
+| 항목 | 값 |
+| --- | --- |
+| 플랫폼 | G마켓 |
+| 상품명 예시 | 대용량 스테인리스 보온병 500ml 텀블러 |
+| 상품명 한도 | 37 / 100byte · 점검 100점 |
+| 할인 | 33% OFF |
+| 가격 | 19,900원 (정상가 29,900원 · 쿠폰 시 16,900원) |
+| 생성 결과 | 상품명 후보 4안 · 배지 문구 4개 · 특가 카피 6개 |
+
+### 4-5. 할인율 계산과 행사명 주의사항
+
+할인율은 **내림** (정가 − 할인가) ÷ 정가 × 100 기준이라 실제 판매 화면 표시와 1% 정도 다를 수 있습니다. 플랫폼 기준은 운영 정책에 따라 바뀔 수 있으니 등록 화면의 안내를 한 번 더 확인하세요. 문구는 입력값과 문장 틀을 조합해 만든 초안입니다.
+
+**빅스마일데이는 G마켓·옥션 행사명**입니다. 상품명에는 행사명(오늘만특가·올킬·빅스마일데이 등)을 넣을 수 없으니 **홍보문구·배너·기획전 문구**에만 쓰고, 11번가에는 자사 행사명 기준으로 바꿔 쓰세요.
+
+### 4-6. 이렇게 쓰면 안전합니다 — 함께 쓰는 도구
+
+- [상품명 · 썸네일 미리보기](https://snsdam.com/commerce-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 오늘의집·에이블리·지그재그·당근 상품명 말줄임과 100점 진단, 1:1 썸네일 미리 점검
+- [마진 · 수수료 계산기](https://snsdam.com/commerce-margin-calc?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 스마트스토어·쿠팡·무신사·올리브영·오픈마켓 수수료와 배송비·광고비·부가세로 건당 순이익·실마진율·최대 CPA·권장 판매가 계산
+- [상세페이지 금지어 체크기](https://snsdam.com/store-detail-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 스마트스토어·쿠팡 상품명·상세 문구에서 표시광고법·식약처 금지어를 하이라이트하고 대체 표현과 구매전환 5요소 점검
+- [올리브영·무신사·마켓컬리 상품명 금지어 점검기](https://snsdam.com/beauty-food-copy-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 플랫폼별 금지·주의 표현 실시간 하이라이트와 모바일 목록 잘림 미리보기
+- [찜 · 알림받기 리워드 캠페인 문구](https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 플랫폼 24곳 × 리워드 6종 → 채널 문구 5안, 실제 버튼 명칭 표
+
+### 4-7. 오픈마켓 관련 상품 단가 (2026년 12월 31일 기준)
+
+| 상품 | 단가 (1,000개당) | 최소 주문 수량 | 서비스 평균 시작 |
+| --- | --- | --- | --- |
+| G마켓 실제 한국인 관심상품 | 160,000원 | 5개 | 0\~6시간 |
+| G마켓 실제 한국인 관심매장 | 160,000원 | 5개 | 0\~6시간 |
+| 옥션 실제 한국인 관심상품 | 160,000원 | 5개 | 0\~6시간 |
+| 옥션 실제 한국인 관심 판매자 | 160,000원 | 5개 | 0\~6시간 |
+| 11번가 실제 한국인 상품찜 | 160,000원 | 5개 | 0\~6시간 |
+
+실제 한국인이 직접 참여하는 방식이며, 통계에는 광고차단 등으로 20\~40% 적게 잡힐 수 있습니다(작업은 정상적으로 모두 이루어집니다).
+
+---
+
+## 5. 패션 앱 상품명 · 알림 문구 생성기(`/fashion-platform-helper`) — 에이블리·지그재그·29CM·W컨셉 태그 조합
+
+[패션 앱 상품명 · 알림 문구 생성기](https://snsdam.com/fashion-platform-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)는 에이블리·지그재그·29CM·W컨셉 상품 등록 문구를 만들어 주는 도구입니다. 아이템·브랜드·핏·소재·컬러·사이즈·타겟·무드를 넣으면 패션 앱별 **상품명 태그 조합 4안**과 입력 상품명 점검, 사이즈·체형 가이드 문구 3안, 룩북 한 줄 설명 3안, 재입고 알림·쿠폰 받기·라이브 알림 유도 문구 3안씩(총 9안)을 만들어 원클릭으로 복사합니다.
+
+### 5-1. 플랫폼별 상품명 규칙 — 에이블리 100자·목록 28자 잘림, 지그재그 한글·영어·숫자만
+
+| 플랫폼 | 상품명 규칙 |
+| --- | --- |
+| 에이블리 | 최대 100자 (20\~40자 권장 · 앱 목록은 약 28자에서 잘림) · 해시태그 최대 30개(한글·영문·숫자만, 공백 불가) · 최상급·효능 단정과 타 브랜드 연상 표현은 제한 |
+| 지그재그 | 최대 100자 · 한글·영어·숫자만 (2021-12 정책) |
+| 29CM | 브랜드·아이템을 간결하게 — 공개 한도 미확인(판매자센터 가이드 확인) |
+| W컨셉 | 컨템포러리 톤 — 공개 한도 미확인(판매자센터 가이드 확인) |
+
+공통 권장 길이는 **50자 이내**입니다.
+
+### 5-2. 입력 항목과 4단계 사용법
+
+1. **플랫폼 선택** — 에이블리·지그재그·29CM·W컨셉 중 판매할 앱을 고릅니다.
+2. **상품 정보 입력** — 아이템·상품명 초안(필수 · 권장 50자 이내 · 최대 100자), 브랜드명(선택), 핏·실루엣, 소재, 컬러, 사이즈, 타겟·무드, 프로모션(선택 없음(기본) / 재입고 알림 / 쿠폰 받기 / 라이브 알림받기)을 적습니다.
+3. **문구 만들기** — 상품명 태그 조합·점검 결과·사이즈 가이드·룩북 설명·유도 문구를 생성합니다.
+4. **복사해 등록** — 복사한 문구를 파트너센터의 상품명·상세페이지·알림 문구에 붙여 넣습니다.
+
+입력한 내용은 서버로 전송되지 않고 브라우저 안에서만 문구를 만듭니다.
+
+### 5-3. 결과 — 상품명 태그 조합 4안 · 점검 · 사이즈 가이드 3안 · 룩북 3안 · 알림 유도 9안
+
+- **패션 앱별 상품명 태그 조합 4안**
+- **입력한 상품명 점검** — 글자수 100자 · 목록 잘림 28자 · 특수문자 · 이모지 · 중복 단어 · 브랜드 연상 · 과장 표현 · 핵심 정보
+- **사이즈 · 체형 가이드 문구 3안**
+- **룩북 한 줄 설명 3안**
+- **재입고 알림 유도 문구 3안**
+- **쿠폰 받기 유도 문구 3안**
+- **라이브 알림받기 유도 문구 3안**
+
+문구별 [복사] 버튼과 전체 복사, 다시 만들기 기능이 있습니다. 플랫폼 규격은 2026년 12월 확인 공개 안내 기준이며 운영 정책에 따라 달라질 수 있으니 파트너센터의 최신 안내를 한 번 더 확인하세요.
+
+### 5-4. 예시로 보는 결과 — "오버핏 울 브이넥 니트 2color" 19자 · 점검 100점
+
+| 항목 | 값 |
+| --- | --- |
+| 플랫폼 | 에이블리 |
+| 상품명 예시 | 오버핏 울 브이넥 니트 2color |
+| 글자수 | 19 / 100자 · 점검 100점 |
+| 목록 잘림 참고 | 28자 |
+| 핏·소재 태그 | 4개 |
+| 가격 예시 | 49,000원 (정상가 59,000원) |
+| 생성 결과 | 유도 문구 9개(재입고 3 · 쿠폰 3 · 라이브 알림 3) |
+
+### 5-5. 이렇게 쓰면 안전합니다 — 함께 쓰는 도구
+
+- [상품명 · 썸네일 미리보기](https://snsdam.com/commerce-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 에이블리·지그재그 상품명 말줄임과 100점 진단
+- [올리브영·무신사·마켓컬리 상품명 금지어 점검기](https://snsdam.com/beauty-food-copy-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 플랫폼별 금지·주의 표현 실시간 하이라이트
+- [SNS 이미지 규격 자르기·리사이저](https://snsdam.com/image-resizer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 인스타 1:1·4:5, 릴스·쇼츠 9:16, 유튜브 16:9로 잘라 저장
+- [스마트스토어·쿠팡 대표이미지 규격 검사·리사이즈](https://snsdam.com/product-image-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo) — 1000×1000 흰 배경·750×1000·1300×1300
+
+### 5-6. 패션 앱 관련 상품 단가 (2026년 12월 31일 기준)
+
+| 플랫폼 | 상품 | 단가 (1,000개당) | 최소 주문 수량 |
+| --- | --- | --- | --- |
+| 에이블리 | 실제 한국인 상품찜 | 150,000원 | 5개 |
+| 에이블리 | 실제 한국인 마켓찜 | 249,900원 | 5개 |
+| 에이블리 | 실제 한국인 리뷰 도움돼요 | 249,900원 | 5개 |
+| 에이블리 | 실제 한국인 라이브 알림받기 | 160,000원 | 5개 |
+| 에이블리 | 실제 한국인 장바구니 | 160,000원 | 5개 |
+| 에이블리 | 실제 한국인 재입고 알림 | 160,000원 | 5개 |
+| 에이블리 | 실제 한국인 쿠폰 받기 | 160,000원 | 5개 |
+| 지그재그 | 실제 한국인 상품찜 | 160,000원 | 5개 |
+| 지그재그 | 실제 한국인 장바구니 | 160,000원 | 5개 |
+| 지그재그 | 실제 한국인 재입고 알림 | 120,000원 | 5개 |
+| 지그재그 | 실제 한국인 리뷰에 도움돼요 | 200,000원 | 5개 |
+| 29CM | 실제 한국인 상품찜 | 160,000원 | 5개 |
+| 29CM | 실제 한국인 브랜드찜 | 300,000원 | 5개 |
+| 29CM | 실제 한국인 장바구니 | 160,000원 | 5개 |
+| W컨셉 | 실제 한국인 상품찜 | 200,000원 | 5개 |
+| W컨셉 | 실제 한국인 브랜드찜 | 360,000원 | 5개 |
+| W컨셉 | 실제 한국인 장바구니 | 160,000원 | 5개 |
+
+에이블리·지그재그는 평균 0\~12시간, 29CM·W컨셉은 평균 0\~6시간에 시작됩니다. 실제 한국인이 직접 참여하는 방식이며, 통계에는 광고차단 등으로 20\~40% 적게 잡힐 수 있습니다.
+
+---
+
+## 6. 신규 4종을 잇는 4단계 흐름
+
+1. **① 게시물·상품 준비** — 오픈마켓 판매자라면 [오픈마켓 상품명 · 특가 문구 생성기](https://snsdam.com/openmarket-promo-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 플랫폼 한도에 맞춘 상품명을, 패션 앱 입점사라면 [패션 앱 상품명 · 알림 문구 생성기](https://snsdam.com/fashion-platform-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 태그 조합·사이즈 가이드·알림 유도 문구를 먼저 만듭니다.
+2. **② 규격·문구 점검** — 스토리 이미지는 [인스타 스토리 규격 검사 · 9:16 비율 맞추기](https://snsdam.com/insta-story-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 9:16·해상도·용량을 확인하고, 안전영역 14%·35%·6%와 스토리 UI 목업으로 글자·로고가 가리지 않는지 봅니다. 상품명은 [상품명 · 썸네일 미리보기](https://snsdam.com/commerce-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)와 [상세페이지 금지어 체크기](https://snsdam.com/store-detail-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 한 번 더 점검합니다.
+3. **③ 주문 타이밍·주문** — 게시물을 올린 직후 [인스타 추천탭 도전 패키지 매칭 · 주문 타이머](https://snsdam.com/explore-challenge-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 30분 카운트다운을 켜고, 유형에 맞는 패키지를 골라 체크리스트 6항목을 확인한 뒤 1회 결제로 주문합니다.
+4. **④ 반응 확인·다음 콘텐츠** — [주문내역] → [처리 내역 보기]에서 1차/2차 항목별 진행 현황을 확인하고, [추천탭 노출 점수 진단기](https://snsdam.com/explore-score?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)로 다음 게시물의 저장·공유·참여율을 점검합니다.
+
+---
+
+## 7. 무료 도구를 안전하게 쓰는 4가지 수칙
+
+1. **비밀번호를 요구하지 않습니다.** SNSDAM(SNS담(sns담))의 무료 도구 93종은 회원가입·로그인 없이 쓸 수 있고, 어떤 도구도 인스타그램·유튜브·틱톡 계정 비밀번호를 묻지 않습니다.
+2. **입력값은 브라우저 안에서만 처리됩니다.** [인스타 스토리 규격 검사](https://snsdam.com/insta-story-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)의 이미지는 서버로 전송되지 않고 브라우저 캔버스에서만 검사·변환·저장되며, 30분 타이머의 업로드 시각과 댓글 3줄도 서버로 보내지 않습니다.
+3. **플랫폼 공식 기준을 확인합니다.** 스토리는 Meta Business Help Center·Meta Ads Guide·Meta for Developers 기준을, 오픈마켓은 G마켓·옥션(ESM+) 100byte·11번가 한글 50자 기준을, 패션 앱은 에이블리 100자·지그재그 한글·영어·숫자만 기준을 따릅니다. 플랫폼 정책은 바뀔 수 있으니 등록 화면·파트너센터 안내를 함께 봅니다.
+4. **보장되지 않는 것은 미리 확인합니다.** 추천탭 도전 패키지는 추천탭(탐색 탭) 노출을 보장하지 않으며 미노출 사유 환불이 불가합니다. 주문 전 체크리스트 6항목으로 링크 형식과 공개 계정 상태를 먼저 확인하세요.
+
+---
+
+## 8. 자주 묻는 질문
+
+**Q. SNSDAM(SNS담) 무료 도구는 회원가입이나 로그인이 필요한가요?**
+아니요. 93종 모두 회원가입·로그인 없이 바로 쓸 수 있고, 계정 비밀번호를 요구하지 않습니다. 입력한 값은 브라우저 안에서만 처리됩니다.
+
+**Q. 인스타 추천탭 도전 패키지 3종은 무엇이 다른가요? 댓글도 포함되나요?**
+체험형 3,900원(6종·댓글X), 사진형 4,500원(6종·커스텀 댓글 3), 릴스형 8,900원(8종·커스텀 댓글 3)입니다. 사진형·릴스형은 한국인 커스텀 댓글 3줄이 포함되고(미입력 시 기본 응원 댓글 3줄 자동), 체험형은 댓글이 없습니다.
+
+**Q. 추천탭 도전 패키지를 주문하면 추천탭 노출이 보장되나요?**
+아니요. 추천탭(탐색 탭) 노출을 보장하지 않으며 계정·콘텐츠 상태에 따라 결과가 다를 수 있습니다. 미노출 사유로는 환불되지 않습니다.
+
+**Q. 30분 타이머의 "권장·마감 임박·경과" 구간은 공식 기준인가요?**
+서비스 원문 "업로드 30분 이내 주문 권장"을 기준으로 도구가 자체 표시하는 참고 구간입니다(0\~10분 권장 · 10\~30분 마감 임박 · 30분 초과 경과). 업로드 시각은 브라우저 안에서만 계산됩니다.
+
+**Q. 인스타 스토리 이미지는 어떤 규격이어야 하나요?**
+Meta Business Help Center 기준 9:16 비율 · 권장 1080×1920 · 최소 600×1067 · JPG/PNG · 최대 30MB입니다. Meta Ads Guide는 1440×2560 · 최소 너비 500px · 비율 허용오차 1% · 최대 30MB를 안내합니다.
+
+**Q. 세이프존 14%·35%·6%는 어떤 기준인가요?**
+상단 14% · 하단 35% · 좌우 6% 비우기는 Meta Ads Guide의 Instagram Stories(광고) 기준입니다. 일반 유기 스토리는 Meta가 공식 세이프존 수치를 공개하지 않아, 도구는 광고 기준을 보수적 가이드로 보여 줍니다. 하단 20%는 링크 스티커 등 하단 UI를 위한 참고 여유입니다.
+
+**Q. 9:16이 아닌 사진도 저장할 수 있나요?**
+네. 꽉 채우기 크롭은 가운데 기준으로 9:16을 채우고, 여백(블러)은 원본을 확대·블러한 배경 위에 원본 전체를, 여백(단색)은 선택한 배경색 위에 원본 전체를 비율 그대로 넣습니다. 1080×1920(권장) 또는 1440×2560(광고 권장)으로 JPG·PNG 저장할 수 있습니다.
+
+**Q. 스토리 이미지 용량이 8MB를 넘으면 어떻게 되나요?**
+앱으로 직접 올리는 일반 스토리는 최대 30MB까지 가능하지만, Meta for Developers의 IG User Media(API 업로드) 안내는 JPEG · 8MB 이하 · sRGB · 9:16입니다. 8MB를 넘으면 9:16 JPG(품질 92%)로 다시 저장해 용량을 줄이는 것을 권장합니다.
+
+**Q. 오픈마켓 상품명 글자 수 제한은 어떻게 되나요?**
+G마켓·옥션(ESM+)은 상품명 100byte(한글 50자 · 영문·숫자 100자), 11번가는 공백 포함 한글 50자(영문·숫자 100자)입니다. 도구가 한도와 제한 기호·중복 단어를 자동으로 점검합니다.
+
+**Q. 빅스마일데이 같은 행사명을 상품명에 넣어도 되나요?**
+아니요. 빅스마일데이는 G마켓·옥션 행사명으로, 상품명에는 행사명(오늘만특가·올킬·빅스마일데이 등)을 넣을 수 없습니다. 홍보문구·배너·기획전 문구에만 쓰고, 11번가에는 자사 행사명 기준으로 바꿔 쓰세요.
+
+**Q. 패션 앱 상품명은 어디서 잘리나요?**
+에이블리는 상품명 한도가 100자(20\~40자 권장)이고 앱 목록에서는 약 28자에서 잘립니다. 지그재그는 100자까지 한글·영어·숫자만 쓸 수 있습니다. 29CM·W컨셉은 공개 한도가 확인되지 않아 판매자센터 가이드를 확인해야 합니다.
+
+**Q. 올린 이미지나 입력값이 서버로 전송되나요?**
+아니요. 스토리 이미지는 브라우저 캔버스 안에서만 검사·변환·저장되고, 30분 타이머·댓글·링크 입력값도 서버로 전송되지 않습니다.
+
+---
+
+## 9. SNSDAM(SNS담) 서비스 이용 안내
+
+콘텐츠와 문구를 준비했다면, SNSDAM(SNS담(sns담))은 인스타그램·유튜브·틱톡·쓰레드·페이스북·X(트위터)·텔레그램·네이버·카카오톡 채널·오픈마켓·패션 앱·면세점·오늘의집·예스24까지 **285개 SNS 상품·100개 카테고리**를 1개당 단가 그대로 주문하는 SNS 활성화 서비스입니다.
+
+- **가격**: 모든 금액은 원화(KRW)로 표시합니다. 결제 금액은 수량 × 1개당 단가입니다.
+- **결제**: **24시간 무통장 자동입금·계좌이체 전용**입니다. 충전 페이지에서 입금자명과 금액을 신청한 뒤 계좌이체하면 24시간 자동으로 확인되어 잔액에 반영됩니다. 신용카드 결제는 운영하지 않습니다.
+- **고객지원**: 로그인 후 **1:1 티켓 문의 전용**으로 받습니다. 접수번호로 바로 확인해 드리며, 카카오톡 상담은 운영하지 않습니다.
+- **주문 안전성**: 주문에는 링크·아이디만 입력하며 계정 비밀번호는 절대 요구하지 않습니다.
+- **언론홍보**: 보도자료 기사 송출이 필요하면 [SNSDAM 언론홍보](https://snsdam.com/press?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 상품과 단가를 확인할 수 있습니다.
+
+### 참고 단가 (원화, 2026년 12월 31일 서비스 목록 기준)
+
+| 플랫폼 | 대표 상품 | 1,000개당 단가 (KRW) |
+| --- | --- | --- |
+| 인스타그램 | 실제 한국인 릴스 조회수 | 4,350원 |
+| 인스타그램 | 외국인 스토리 조회수 | 5,660원 |
+| 인스타그램 | 실제 한국인 좋아요 | 20,100원 |
+| 인스타그램 | 실제 한국인 좋아요 (이벤트) | 16,100원 |
+| 인스타그램 | 실제 한국인 팔로워 | 166,500원 |
+| 인스타그램 | 추천탭 상위노출 [게시물 전용] | 26,100원 |
+| 인스타그램 | 추천탭 상위노출 유지 | 92,300원 |
+| G마켓 | 실제 한국인 관심상품 | 160,000원 |
+| 옥션 | 실제 한국인 관심상품 | 160,000원 |
+| 11번가 | 실제 한국인 상품찜 | 160,000원 |
+| 에이블리 | 실제 한국인 상품찜 | 150,000원 |
+| 에이블리 | 실제 한국인 재입고 알림 | 160,000원 |
+| 지그재그 | 실제 한국인 상품찜 | 160,000원 |
+| 29CM | 실제 한국인 상품찜 | 160,000원 |
+| W컨셉 | 실제 한국인 상품찜 | 200,000원 |
+
+실제 주문 전에는 [SNSDAM 서비스 목록](https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 실시간 단가와 최소 수량을 확인하세요. 93종 무료 도구의 분류·설명을 한 페이지에 정리한 [SNSDAM 무료 도구 가이드(GitHub Pages)](https://sinjomarketing.github.io/)도 함께 볼 수 있습니다.
+
+---
+
+### 마무리
+
+오늘 바로 해볼 수 있는 것은 세 가지입니다. [인스타 스토리 규격 검사 · 9:16 비율 맞추기](https://snsdam.com/insta-story-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 다음 스토리 이미지를 넣어 통과·주의 여부와 안전영역을 확인해 보거나, [오픈마켓 상품명 · 특가 문구 생성기](https://snsdam.com/openmarket-promo-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)나 [패션 앱 상품명 · 알림 문구 생성기](https://snsdam.com/fashion-platform-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에 상품 정보를 넣어 상품명 후보 4안과 배지·알림 문구를 만들어 보거나, [인스타 추천탭 도전 패키지 매칭 · 주문 타이머](https://snsdam.com/explore-challenge-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo)에서 게시물 유형을 골라 3종 패키지 비교와 30분 카운트다운을 켜 보세요. 네 도구 모두 로그인 없이 무료입니다.
+
+---
+
+**참고 링크**
+- SNSDAM(SNS담) 공식 사이트 — https://snsdam.com/?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM(SNS담) 무료 도구 93종 허브 — https://snsdam.com/tools?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 추천탭 도전 패키지 매칭 · 주문 타이머 — https://snsdam.com/explore-challenge-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 스토리 규격 검사 · 9:16 비율 맞추기 — https://snsdam.com/insta-story-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 오픈마켓 상품명 · 특가 문구 생성기 — https://snsdam.com/openmarket-promo-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 패션 앱 상품명 · 알림 문구 생성기 — https://snsdam.com/fashion-platform-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 언팔 확인 사이트(v3) — https://snsdam.com/insta-unfollow?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 추천탭 노출 점수 진단기 — https://snsdam.com/explore-score?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 해시태그 · 금지어 점검기 — https://snsdam.com/insta-tag-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- ✨ 인스타 편의기능 4종 통합 허브 — https://snsdam.com/insta-kit?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 프로필 바이오 문구 생성기 — https://snsdam.com/insta-bio-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 업종별 해시태그 자동 조합기 — https://snsdam.com/hashtag-mixer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 업로드 골든타임 스케줄러 — https://snsdam.com/posting-time?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 릴스 첫 3초 후킹 문구 · 자막 생성기 — https://snsdam.com/reels-hook?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 릴스 · 쇼츠 안전영역 검사기 — https://snsdam.com/reels-safezone?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNS 이미지 규격 자르기 · 리사이저 — https://snsdam.com/image-resizer?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 · 틱톡 게시물 피드 미리보기 — https://snsdam.com/post-preview?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 숏폼 영상 규격 검사기 — https://snsdam.com/shorts-video-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 쇼츠 · 릴스 세로 커버 규격 검사 · 리사이즈 — https://snsdam.com/shorts-cover-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 상품명 · 썸네일 미리보기 — https://snsdam.com/commerce-title-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 마진 · 수수료 계산기 — https://snsdam.com/commerce-margin-calc?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 상세페이지 금지어 체크기 — https://snsdam.com/store-detail-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 올리브영 · 무신사 · 마켓컬리 상품명 금지어 점검기 — https://snsdam.com/beauty-food-copy-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 찜 · 알림받기 리워드 캠페인 문구 — https://snsdam.com/wishlist-event-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 스마트스토어 · 쿠팡 대표이미지 규격 검사 · 리사이즈 — https://snsdam.com/product-image-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 오늘의집 집들이 · 스크랩 문구 생성기 — https://snsdam.com/ohou-content-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 면세점 4곳 상품 · 브랜드 홍보문구 생성기 — https://snsdam.com/dutyfree-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 아이디어스 작품명 · 태그 & 동봉 카드 문구 생성기 — https://snsdam.com/idus-copy-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 카카오톡 선물하기 제목 · 검색 키워드 생성기 — https://snsdam.com/kakao-gift-check?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- UTM · QR 생성기 — https://snsdam.com/utm-builder?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 글자수 · SEO 체크 — https://snsdam.com/text-counter?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 원고 1개 → 8개 플랫폼 동시 변환기 — https://snsdam.com/sns-crosspost-helper?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 서비스 목록 · 단가 — https://snsdam.com/services?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 언론홍보 — https://snsdam.com/press?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 블로그 — https://snsdam.com/blog?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNS 마케팅 무료 도구 93종 총정리(26종 가이드) — https://snsdam.com/blog/snsdam-free-tools-26-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 추천탭(탐색 탭) 가이드 — https://snsdam.com/blog/instagram-explore-tab-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 릴스 · 쇼츠 안전영역 업로드 체크리스트 — https://snsdam.com/blog/reels-safezone-upload-checklist?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 상품명 · 썸네일 점검 가이드 — https://snsdam.com/blog/commerce-title-thumbnail-check-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 캡션 해시태그 개수 기준과 줄바꿈 정리법 — https://snsdam.com/blog/instagram-caption-hashtag-reach?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 오늘의집 콘텐츠 주문 가이드 — https://snsdam.com/blog/ohouse-content-order-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- UTM 링크 추적 가이드 — https://snsdam.com/blog/utm-link-tracking-guide?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- 인스타 주문 설계 가이드 — https://snsdam.com/blog/snsdam-insta-order-design?utm_source=velog&utm_medium=referral&utm_campaign=daily_seo
+- SNSDAM 무료 도구 가이드(GitHub Pages) — https://sinjomarketing.github.io/
